@@ -45,7 +45,7 @@ Use acquisition to handle the recording
 
 1. Check that the correct setting is loaded (File -> Load Settings). See if the missing channels are still missing.
 2. Close and re-open Acquisition Programs (remember to save preparations if you have already begun).
-3. Restart Acquisition Programs. You find this option under the Neuromag top menu, "Maintenance". (Menu -> Neruomag -> Maintenance -> Restart  Acquisition). A terminal will pop up—type y to confirm. The restart might take a couple of minutes. Once the restart has completed, you need to restart Acquisition and also launch the Tuner and reload the current tunings you are using. 
+3. Restart Acquisition Programs. You find this option under the Neuromag top menu, "Maintenance". (Menu -> Neruomag -> Maintenance -> Restart  Acquisition). A terminal will pop up—type y to confirm. The restart might take a couple of minutes. Once the restart has completed, you need to restart Acquisition and also launch the Tuner and reload the current tunings you are using.
 4. If none of the above works, you will need to do a "hard reset". Close any open instances of Acquisition. You then need to go into the machine room (through Daniel's office). Open the right door on the cabinet in the middle of the room. Look for a sticker pointing to a reset button. Press that button. Watch all lights flash red and then go all green (look for any red lights; there should be none).
 
 
@@ -67,7 +67,7 @@ C. Select the sound tubes as output.
 D. Select the Control Room speakers (the small speakers next to the mixer) as output.
 
 E. Talkback. Hold down either button to use the mixer to speak to the participant inside the MSR.
-   - Left button: speak though sound tubes. 
+   - Left button: speak though sound tubes.
    - Right button: speak though the backpanel speakers.
 
 F. Microphone for talkback.
@@ -76,7 +76,7 @@ G. Volume adjustment
 
 
 ## Before measurement
-1. Make sure speakers in the control room are turned on. 
+1. Make sure speakers in the control room are turned on.
 > ! There are separate speakers for the stimuli audio and the talkback microphone. The left ones are for stimuli audio and the right ones are for talkback.
 2. Make sure audio mixer is on and that you have the right configuration (MSR speakers or sound tubes)
 > ! If using the sound tubes be carful not to have too loud talkback volume
@@ -98,7 +98,7 @@ Remember to press the correct talkback button when communicating the the partici
 - Check that the sound on the Stimulation Computer is on and at full volume.
 - Make sure that the correct input is selected (A in the figure above).
 - Make sure that the correct output is selected (B or C in the figure above).
-- For sound tubes: check that the sound tube amplifier is switched on. The sound tube amplifier is located in the Stimulus Cabinet. Switch it on if it is switched off. WARNING: do not switch it on a participant has the sound tubes in their ears. 
+- For sound tubes: check that the sound tube amplifier is switched on. The sound tube amplifier is located in the Stimulus Cabinet. Switch it on if it is switched off. WARNING: do not switch it on a participant has the sound tubes in their ears.
 - For backpanel speakers: check that the backpanel speaker amplifiers are switched on. The amplifiers are located on the top shelf of the MSR Cabinet. Switch on the amplifiers (the two small boxed; they should be blinking rapidly) and the input/output board if any are switched off.
 
 ### There is no sound from the MSR/I cannot hear the participant
@@ -112,6 +112,7 @@ Remember to press the correct talkback button when communicating the the partici
 - Make sure that the sound mixer is turned on. The sound also go through the video mixer; make sure that the video mixer is also turned on. Buttons on the video mixer have a red light when they are turned on. There is a small on/off switch on the back of the video mixer to turn it back on if it has been turned off.
 
 ---
+
 # Check channels
 
 After [tuning](#tuning) and before each measurement you should check the channels.
@@ -162,7 +163,7 @@ In Squiddler:
 > ! To start eye-tracker in simulation mode type *t -x* and press enter
 
 3. Make sure you have the right configuration for your needs
-4. Adjust eye-tracker by moving the arm or by tilting the screen a bit. 
+4. Adjust eye-tracker by moving the arm or by tilting the screen a bit.
 
 ## During measurement
 1. Monitor eye-positions
@@ -181,6 +182,7 @@ In Squiddler:
 The eye-tracker has been disconnected from the cables in the MSR. Reconnect the eye-tracker or close the eye-tracking program.
 
 ---
+
 # File naming
 
 Plan in advance how you want to name your files. You may have different conditions or times of measurement. Plan also for how you want to name the files if you have to stop recordings.
@@ -192,14 +194,16 @@ Plan in advance how you want to name your files. You may have different conditio
 <u>Problem</u>: One or more recording is saved with a wrong filename
 
 <u>Solution</u>: rename filenames
-1. Open a terminal: go to the data folder (replace <text> with the text that applies your project; do not write the < > signs): 
+1. Open a terminal: go to the data folder (replace <text> with the text that applies your project; do not write the < > signs):
 /neuro/data/sinhue/<your_project_name>/NatMEG_<number>/<YYMMDD>
-2. Rename the file: 
-mv <old_filename.fif> <new_filename.fif>. 
+2. Rename the file:
+mv <old_filename.fif> <new_filename.fif>.
 Press enter.
 
 > ! Be aware that if a file with the new filename already exists, it will be overwritten with no option to recover the lost data. Rename any overlapping named file first.
+
 ---
+
 # HPI
 
 ## Before measurement
@@ -219,7 +223,7 @@ The head position is read from the latest HPI fit. Click" Reload HPI" to update 
 
 You can rotate the head in the head position tool using the buttons on the GUI or by using the mouse wheel. You can change what is displayed (helmet, transparency, HPI on/off, head point fits, etc.) by pressing "Options...".
 
-To view the head position from a previous file (e.g. for comparison) open a new terminal window and type: 
+To view the head position from a previous file (e.g. for comparison) open a new terminal window and type:
 > /data/MNE/mne_visualize_hpi_file <filename>
 
 The <filename> is the filename of the file you want to read including the full path
@@ -295,7 +299,9 @@ Presentation will still as a default run on the first monitor. Change the monito
 
 ## After measurement
 Remember to switch the screens back to the standard setting when you are done.
+
 ---
+
 # Screen and projector
 
 ## Equipment required
@@ -342,4 +348,3 @@ No action required
 
 > ! The tuning procedure takes up to 15 min. Make sure that you have enough time to run the tuning procedure and always check the tuning well in advance before your participant arrives.
 > ! If channels are missing, you might have to restart Acquisition (see this [Acquisition section](#acquisition)) before continuing with the tuning or call for assistance.
-
