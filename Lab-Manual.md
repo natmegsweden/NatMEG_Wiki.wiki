@@ -1,6 +1,5 @@
 # The NatMEG Lab Manual
 
-
 **[Acquisition](#acquisition)**
 
 **[Audio mixer](#audio-mixer)**
@@ -20,6 +19,23 @@
 **[Screen and projector](#screen-and-projector)**
 
 **[Tuning](#tuning)**
+
+
+<img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/natmeg_logo.jpg" alt="natmeg_logo" width="150"/>
+<div style="visibility: hidden">
+\
+\
+\
+
+![](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/natmeg_logo.jpg){width=150px}
+
+
+\
+\
+
+</div>
+
+2021-08-17
 
 ---
 
