@@ -25,6 +25,7 @@
 
 <br>
 <br>
+<br>
 <center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/natmeg_logo.jpg" alt="natmeg_logo" width="150"/>
 <br>
