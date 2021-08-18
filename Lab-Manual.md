@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # The NatMEG Lab Manual (test)
+=======
+# The NatMEG Lab Manual
+>>>>>>> 7cca0f7bd440fa747df239ee462da10b0d4d9196
 
 **[Acquisition](#acquisition)**
 
