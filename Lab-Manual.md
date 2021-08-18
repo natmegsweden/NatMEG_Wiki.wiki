@@ -1,6 +1,7 @@
 
-# The NatMEG Lab Manual (test)
-
+<center>
+# The NatMEG Lab Manual
+</center>
 
 **[Acquisition](#acquisition)**
 
@@ -26,6 +27,7 @@
 <br>
 <center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/natmeg_logo.jpg" alt="natmeg_logo" width="150"/>
+<br>
 <br>
 2021-08-18
 <br>
@@ -89,8 +91,10 @@ Use acquisition to handle the recording
 
 See picture below for an overview of how to control the sound mixer. The mixer should as default always be on. If it is switched off, use the on/off switch on the backside of the mixer to switch it back on.
 
+<center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/audio_mixer_marked.jpg" alt="audio_mixer_marked" width="500"/>
-
+</center>
+	
 A. Select input. Sound from Stimulus Computer (A) and/or Audiofile (B)
 
 B. Select the MSR backpanal loudspeakers as output and adjust the volume.
@@ -182,7 +186,9 @@ Open: Menu -> Neuromag -> Squiddler
 
 In Squiddler:
 
+<center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/squiddler.jpg" alt="squiddler" width="500"/>
+</center>
 
 1. Select channel with slider
 2. Open Commands, click Heat Channel. Wait until the channels settle then inspect if the channel looks fine. Inspect if other channels have been affected by the heating.
@@ -267,7 +273,9 @@ To monitor head position, open a terminal and type:
 
 > /data/MNE/mne_visualize_hpi
 
+<center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-tool.jpg" alt="hpi-tool" width="300"/>
+</center>
 
 The head position is read from the latest HPI fit. Click" Reload HPI" to update the view.
 
@@ -301,7 +309,9 @@ Close head position tool
 
 ### HPI errors
 
+<center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-results.png" alt="hpi-results" width="400"/>
+</center>
 
 <u>Problem</u>: Errors with HPI. It gives an error message or Suggestion is redo HPI.
 
@@ -319,7 +329,9 @@ Close head position tool
 
 # Lab notebook
 
+<center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/lab-notebook.jpg" alt="lab-notebook" width="500"/>
+</center>
 
 The Lab notebook helps you to note important things for your project. You can add project specific details in the Project column, subject specific details in the Subject column or measurement specific details in the Date column. The Lab notebook is saved as json-files and txt-files in your project folder.
 
