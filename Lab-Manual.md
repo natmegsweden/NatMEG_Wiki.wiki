@@ -22,28 +22,20 @@
 
 **[Tuning](#tuning)**
 
-
+<br>
+<br>
+<center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/natmeg_logo.jpg" alt="natmeg_logo" width="150"/>
-<div style="visibility: hidden">
-\
-\
-\
+<br>
+2021-08-18
+<br>
+<br>
+</center>
 
-![](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/natmeg_logo.jpg){width=150px}
-
-
-\
-\
-
-</div>
-
-2021-08-17
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # Acquisition
 
@@ -91,19 +83,13 @@ Use acquisition to handle the recording
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # Audio mixer
 
 See picture below for an overview of how to control the sound mixer. The mixer should as default always be on. If it is switched off, use the on/off switch on the backside of the mixer to switch it back on.
 
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/audio_mixer_marked.jpg" alt="audio_mixer_marked" width="500"/>
-<div style="visibility: hidden">
-![](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/audio_mixer_marked.jpg)
-</div>
-
 
 A. Select input. Sound from Stimulus Computer (A) and/or Audiofile (B)
 
@@ -168,9 +154,7 @@ Remember to press the correct talkback button when communicating the the partici
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # Check channels
 
@@ -199,9 +183,6 @@ Open: Menu -> Neuromag -> Squiddler
 In Squiddler:
 
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/squiddler.jpg" alt="squiddler" width="500"/>
-<div style="visibility: hidden">
-![](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/squiddler.jpg)
-</div>
 
 1. Select channel with slider
 2. Open Commands, click Heat Channel. Wait until the channels settle then inspect if the channel looks fine. Inspect if other channels have been affected by the heating.
@@ -209,9 +190,7 @@ In Squiddler:
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # Eye-tracker
 
@@ -251,9 +230,7 @@ The eye-tracker has been disconnected from the cables in the MSR. Reconnect the 
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # File naming
 
@@ -278,9 +255,7 @@ Press enter.
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # HPI
 
@@ -291,6 +266,7 @@ Press enter.
 To monitor head position, open a terminal and type:
 
 > /data/MNE/mne_visualize_hpi
+
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-tool.jpg" alt="hpi-tool" width="300"/>
 
 The head position is read from the latest HPI fit. Click" Reload HPI" to update the view.
@@ -324,10 +300,8 @@ Close head position tool
 > ! Note that every time you click start in Acquisition, it saves a new preparation, so make sure that you note the time you saved the preparation with the digitized HPI on the digitization PC.
 
 ### HPI errors
+
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-results.png" alt="hpi-results" width="400"/>
-<div style="visibility: hidden">
-![](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-results.png)
-</div>
 
 <u>Problem</u>: Errors with HPI. It gives an error message or Suggestion is redo HPI.
 
@@ -341,16 +315,11 @@ Close head position tool
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # Lab notebook
 
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/lab-notebook.jpg" alt="lab-notebook" width="500"/>
-<div style="visibility: hidden">
-![](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/lab-notebook.jpg)
-</div>
 
 The Lab notebook helps you to note important things for your project. You can add project specific details in the Project column, subject specific details in the Subject column or measurement specific details in the Date column. The Lab notebook is saved as json-files and txt-files in your project folder.
 
@@ -377,9 +346,7 @@ This shuts down all Firefox processes. Then open the notebook server and the not
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # Monitors
 ## Dual monitors
@@ -396,9 +363,7 @@ Remember to switch the screens back to the standard setting when you are done.
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # Screen and projector
 
@@ -421,9 +386,7 @@ Just remember that the participant can see what you see on the screen.
 
 ---
 
-<div style="page-break-after: always; visibility: hidden">
-\newpage
-</div>
+<div style="page-break-after: always; visibility: hidden"><br></div>
 
 # Tuning
 Tuning is not always needed, but recommend at least for the first measure of the day.
