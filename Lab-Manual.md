@@ -204,7 +204,7 @@ Open: Menu -> Neuromag -> Squiddler
 In Squiddler:
 
 <center>
-<img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/squiddler.jpg" alt="squiddler" width="500"/>
+<img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/squiddler.png" alt="squiddler" width="500"/>
 </center>
 
 1. Select channel with slider
