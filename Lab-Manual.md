@@ -17,6 +17,8 @@
 
 **[Lab notebook](#lab-notebook)**
 
+**[Maxfilter](#maxfilter)**
+
 **[Monitors](#monitors)**
 
 **[Screen and projector](#screen-and-projector)**
@@ -30,7 +32,7 @@
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/natmeg_logo.jpg" alt="natmeg_logo" width="150"/>
 <br>
 <br>
-2021-08-18
+2021-08-24
 <br>
 <br>
 </center>
@@ -84,6 +86,12 @@ Use acquisition to handle the recording
 3. Restart Acquisition Programs. You find this option under the Neuromag top menu, "Maintenance". (Menu -> Neruomag -> Maintenance -> Restart  Acquisition). A terminal will pop up—type y to confirm. The restart might take a couple of minutes. Once the restart has completed, you need to restart Acquisition and also launch the Tuner and reload the current tunings you are using.
 4. If none of the above works, you will need to do a "hard reset". Close any open instances of Acquisition. You then need to go into the machine room (through Daniel's office). Open the right door on the cabinet in the middle of the room. Look for a sticker pointing to a reset button. Press that button. Watch all lights flash red and then go all green (look for any red lights; there should be none).
 
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
+
 ---
 
 <div style="page-break-after: always; visibility: hidden"><br></div>
@@ -95,7 +103,7 @@ See picture below for an overview of how to control the sound mixer. The mixer s
 <center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/audio_mixer_marked.jpg" alt="audio_mixer_marked" width="500"/>
 </center>
-	
+
 A. Select input. Sound from Stimulus Computer (A) and/or Audiofile (B)
 
 B. Select the MSR backpanal loudspeakers as output and adjust the volume.
@@ -157,6 +165,12 @@ Remember to press the correct talkback button when communicating the the partici
 - Make sure that you are using the correct talkback option; i.e. using the sound tube talkback when using the sound tubes.
 - Make sure that the sound mixer is turned on. The sound also go through the video mixer; make sure that the video mixer is also turned on. Buttons on the video mixer have a red light when they are turned on. There is a small on/off switch on the back of the video mixer to turn it back on if it has been turned off.
 
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
+
 ---
 
 <div style="page-break-after: always; visibility: hidden"><br></div>
@@ -194,6 +208,12 @@ In Squiddler:
 1. Select channel with slider
 2. Open Commands, click Heat Channel. Wait until the channels settle then inspect if the channel looks fine. Inspect if other channels have been affected by the heating.
 3. Repeat 1-2 for all bad channels.
+
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
 
 ---
 
@@ -235,6 +255,12 @@ In Squiddler:
 ### The eye-tracking program is beeping and blinking
 The eye-tracker has been disconnected from the cables in the MSR. Reconnect the eye-tracker or close the eye-tracking program.
 
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
+
 ---
 
 <div style="page-break-after: always; visibility: hidden"><br></div>
@@ -259,6 +285,12 @@ mv <old_filename.fif> <new_filename.fif>.
 Press enter.
 
 > ! Be aware that if a file with the new filename already exists, it will be overwritten with no option to recover the lost data. Rename any overlapping named file first.
+
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
 
 ---
 
@@ -324,6 +356,12 @@ Close head position tool
 5. Check for loose coils that might have come off. Do not try to re-attach them; go to step six.
 6. Redo HPI/isotrak fit: Get the participant out of the scanner to the preparation area. Then reposition/re-attach HPI coils and redo the digitization.
 
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
+
 ---
 
 <div style="page-break-after: always; visibility: hidden"><br></div>
@@ -357,6 +395,53 @@ Make sure all notes have been added and close the Lab notebook
 
 This shuts down all Firefox processes. Then open the notebook server and the notebook from the desktop.
 
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
+
+---
+
+<div style="page-break-after: always; visibility: hidden"><br></div>
+
+# Maxfilter (scripts)
+
+It is convenient to use a script to loop through your raw fif-files with MaxFilter. MaxFilter is installed on DANA.
+
+## Before measurement
+1. Copy the master **data_scripts/avg_headpos/maxfilter_avgHead.sh** to your own directory.
+2. Change the settings in the headers to match your desired processing pipeline.
+3. Make executable
+  > chmod u+x <your_file_name.sh>
+
+
+## During measurement
+No action required
+
+## After measurement
+1. Run your personalized maxfilter script (cd into correct folder)
+  > ./<your_file_name.sh>
+2. When analysis is done, upload to server
+
+### Maxfilter names guide
+
+* *sss*: processed with Signal Space Separation.
+* *tsss*: processed with Temporal Signal Space Separation.
+* *mc*: applied movement correction.
+* *ds*: data is downsampled.
+* *quat*: quaternion; it has estimated the head movement but not done movement correction (this is represented in quaternion format).
+
+### Note
+
+This pipeline is a wrapper for running Neuromag MaxFilter inside the NatMEG infrastructure at Karolinska Insitutet, Sweden (www.natmeg.se). Neuromag MaxFilter is a commercial software licenses by Electra Neuromag. The head position averagers are written in Python and use functions from MNE-Python (https://martinos.org/mne/stable/index.html). The pipeline has been tested to work on DANA, but no guarrantee is provided that it will work elsewhere!
+
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
+
 ---
 
 <div style="page-break-after: always; visibility: hidden"><br></div>
@@ -373,6 +458,12 @@ Presentation will still as a default run on the first monitor. Change the monito
 
 ## After measurement
 Remember to switch the screens back to the standard setting when you are done.
+
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
 
 ---
 
@@ -396,6 +487,12 @@ Just remember that the participant can see what you see on the screen.
 ## After measurement
 1. Move the screen away from the chair
 2. Turn off the projector by pressing twice on the remote
+
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
 
 ---
 
@@ -430,3 +527,9 @@ No action required
 > ! The tuning procedure takes up to 15 min. Make sure that you have enough time to run the tuning procedure and always check the tuning well in advance before your participant arrives.
 
 > ! If channels are missing, you might have to restart Acquisition (see this [Acquisition section](#acquisition)) before continuing with the tuning or call for assistance.
+
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
