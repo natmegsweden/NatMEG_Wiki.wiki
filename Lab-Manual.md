@@ -1,6 +1,8 @@
 
 <center>
+
 # The NatMEG Lab Manual
+
 </center>
 
 **[Acquisition](#acquisition)**
