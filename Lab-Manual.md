@@ -9,6 +9,8 @@
 
 **[Audio mixer](#audio-mixer)**
 
+**[BeyondCompare](#beyondcompare)**
+
 **[Check channels](#check-channels)**
 
 **[Eye-tracker](#eye-tracker)**
@@ -55,7 +57,7 @@ Open: Menu -> Neuromag -> Acquisition
 1. Load project
 2. Load settings
 3. Add participant (as Patient)
-4. Load digitisation
+4. Load preparation
 
 ## During measurement
 
@@ -86,7 +88,7 @@ Use acquisition to handle the recording
 1. Check that the correct setting is loaded (File -> Load Settings). See if the missing channels are still missing.
 2. Close and re-open Acquisition Programs (remember to save preparations if you have already begun).
 3. Restart Acquisition Programs. You find this option under the Neuromag top menu, "Maintenance". (Menu -> Neruomag -> Maintenance -> Restart  Acquisition). A terminal will pop up—type y to confirm. The restart might take a couple of minutes. Once the restart has completed, you need to restart Acquisition and also launch the Tuner and reload the current tunings you are using.
-4. If none of the above works, you will need to do a "hard reset". Close any open instances of Acquisition. You then need to go into the machine room (through Daniel's office). Open the right door on the cabinet in the middle of the room. Look for a sticker pointing to a reset button. Press that button. Watch all lights flash red and then go all green (look for any red lights; there should be none).
+4. If none of the above works, you will need to do a "hard reset". Open the text-file "hard reset" and follow the instructions
 
 <center>
 
@@ -166,6 +168,39 @@ Remember to press the correct talkback button when communicating the the partici
 - Make sure that the MSR monitor (the big loudspeaker on top of the Stimulation Cabinet) is switched on. The on/off switch is on the backside of the MSR monitor. The light in the logo on the front of the monitor will be on when the monitor is turned on.
 - Make sure that you are using the correct talkback option; i.e. using the sound tube talkback when using the sound tubes.
 - Make sure that the sound mixer is turned on. The sound also go through the video mixer; make sure that the video mixer is also turned on. Buttons on the video mixer have a red light when they are turned on. There is a small on/off switch on the back of the video mixer to turn it back on if it has been turned off.
+
+<center>
+
+[To the top](#the-natmeg-lab-manual)
+
+</center>
+
+---
+
+<div style="page-break-after: always; visibility: hidden"><br></div>
+
+# BeyondCompare
+
+BeyondCompare is a file-manager and ftp-client primarily used to upload your files to the Archive server.
+
+## Before measurement
+
+No action requiered
+
+## During measurement
+
+No action requiered
+
+## After measurement
+
+1. To view your data path on Archive type:
+> <your_project_name>@archive.natmeg.se
+> log in using your credentials
+
+2. Make sure you have the local data path corresponding to the server path
+3. Sync or copy files between DANA and Archive
+
+> When you have finished processing your files on DANA (eg. MaxFilter), and uploaded everything to Archive, please delete the files from DANA in order to save space
 
 <center>
 
@@ -278,15 +313,23 @@ Plan in advance how you want to name your files. You may have different conditio
 
 <u>Problem</u>: One or more recording is saved with a wrong filename
 
-<u>Solution</u>: rename filenames
+<u>Solution</u>: rename filenames (three ways)
 
-1. Open a terminal: go to the data folder (replace <text> with the text that applies your project; do not write the < > signs):
-/neuro/data/sinhue/<your_project_name>/NatMEG_<number>/<YYMMDD>
-2. Rename the file:
-mv <old_filename.fif> <new_filename.fif>.
-Press enter.
-
+1. Open a terminal
+  1. cd to data folder (replace <text> with the text that applies your project; do not write the < > signs):
+  > /neuro/data/sinhue/<your_project_name>/NatMEG_<number>/<YYMMDD>
+  2. Rename the file:
+  > mv <old_filename.fif> <new_filename.fif>.
+  3. Press enter.
 > ! Be aware that if a file with the new filename already exists, it will be overwritten with no option to recover the lost data. Rename any overlapping named file first.
+2. Open folder window
+  1. Go to /neuro/data/sinhue/<your_project_name>
+  2. Right click and rename file
+3. Open [BeyondCompare](#beyondcompare)
+  1. Open your project path
+  2. Right click and rename file
+> ! Using BeyondCompare on DANA you can also rename files you have uploaded to Archive
+
 
 <center>
 
@@ -302,11 +345,11 @@ Press enter.
 
 ## Before measurement
 1. Check so that the correct HPI preparation is loaded
-2. Remember to check  *cHPI*  in the Acquisition window
+2. Remember to check  **cHPI**  in the Acquisition window
 
 To monitor head position, open a terminal and type:
 
-> /data/MNE/mne_visualize_hpi
+> mneHeadPos
 
 <center>
 <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-tool.jpg" alt="hpi-tool" width="300"/>
@@ -318,15 +361,15 @@ The head position is read from the latest HPI fit. Click" Reload HPI" to update 
 
 ## During measurement
 
-1. After each time you've stopped a measurement you need to check the *cHPI* box again
+1. After each time you've stopped a measurement you need to check the  **cHPI** box again
 
 You can rotate the head in the head position tool using the buttons on the GUI or by using the mouse wheel. You can change what is displayed (helmet, transparency, HPI on/off, head point fits, etc.) by pressing "Options...".
 
 To view the head position from a previous file (e.g. for comparison) open a new terminal window and type:
 
-> /data/MNE/mne_visualize_hpi_file <filename>
+> /data/MNE/mne_visualize_hpi_file <your_file_name>
 
-The <filename> is the filename of the file you want to read including the full path
+The <your_file_name> is the filename of the file you want to read including the full path
 
 ## After measurement
 Close head position tool
@@ -377,8 +420,8 @@ Close head position tool
 The Lab notebook helps you to note important things for your project. You can add project specific details in the Project column, subject specific details in the Subject column or measurement specific details in the Date column. The Lab notebook is saved as json-files and txt-files in your project folder.
 
 ## Before measurement
-1. Start a notebook server if one is not already running (in the Terminal)
-2. Start Lab notebook
+1. Start a notebook server from the desktop (if one is not already running in the Terminal)
+2. Start Lab notebook from the desktop
 3. Choose Project, Subjects and Date (automatically todays date)
 
 ## During measurement
@@ -412,11 +455,11 @@ This shuts down all Firefox processes. Then open the notebook server and the not
 It is convenient to use a script to loop through your raw fif-files with MaxFilter. MaxFilter is installed on DANA.
 
 ## Before measurement
-1. Copy the master **data_scripts/avg_headpos/maxfilter_avgHead.sh** to your own directory.
+1. Copy the master **/home/master/data_scripts/avg_headpos/maxfilter_avgHead.sh** to your own directory.
 2. Change the settings in the headers to match your desired processing pipeline.
 3. Make executable
   > chmod u+x <your_file_name.sh>
-
+> ! To check if the file is executable type ls -l <your_file_name.sh>
 
 ## During measurement
 No action required
