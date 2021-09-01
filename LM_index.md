@@ -1,7 +1,7 @@
 
 <center>
 
-# The NatMEG Lab Manual
+# The NatMEG Lab Manual [pdf]()
 
 </center>
 
