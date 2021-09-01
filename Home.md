@@ -1,18 +1,18 @@
 Welcome to the NatMEG wiki, here you can find documentation for issues related to the NatMEG lab, including lab guides, the data analysis infrastructure (the Compute server), and tips for data analysis.
 
 ## Working in the lab
-* [Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_acquisition)
-* [Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_audio-mixer)
-* [BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_beyond-compare)
-* [Check channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_check-channels)
-* [Eye-tracker](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_eye-tracker)
-* [File naming](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_file-naming)
-* [HPI](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_hpi)
-* [Lab notebook](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_lab-notebook)
-* [Maxfilter](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_maxfilter)
-* [Monitors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_monitors)
-* [Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_screen-and-projector)
-* [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_tuning)
+* [Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Acquisition)
+* [Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Audio-mixer)
+* [BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Beyond-compare)
+* [Check channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Check-channels)
+* [Eye-tracker](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Eye-tracker)
+* [File naming](https://github.com/natmegsweden/NatMEG_Wiki/wiki/File-naming)
+* [HPI](https://github.com/natmegsweden/NatMEG_Wiki/wiki/HPI)
+* [Lab notebook](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-notebook)
+* [Maxfilter](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Maxfilter)
+* [Monitors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Monitors)
+* [Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Screen-and-projector)
+* [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Tuning)
 
 ##### [(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
 
