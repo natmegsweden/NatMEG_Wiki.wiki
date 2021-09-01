@@ -13,7 +13,6 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [Monitors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_monitors)
 * [Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_screen-and-projector)
 * [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_tuning)
-
 * [NatMEG Lab Manual (pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
 
 ## Setting up data analysis
