@@ -1,7 +1,9 @@
 
 <center>
 
-# The NatMEG Lab Manual [Download pdf](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
+# The NatMEG Lab Manual
+
+### [Download pdf](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
 
 </center>
 
