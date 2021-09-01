@@ -1,7 +1,6 @@
 ## [HOME](https://github.com/natmegsweden/NatMEG_Wiki/wiki)
 
 ## Working in the lab
-##### [(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
 * [Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_acquisition)
 * [Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_audio-mixer)
 * [BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_beyond-compare)
