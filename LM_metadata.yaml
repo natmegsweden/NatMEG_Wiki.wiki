@@ -20,14 +20,14 @@ toc: true
 toc-depth: 1
 
 input-files:
-  - LM_aquisition.md
-  - LM_audio-mixer.md
-  - LM_beyond-compare.md
-  - LM_check-channels.md
-  - LM_eye-tracker.md
-  - LM_file-naming.md
-  - LM_hpi.md
-  - LM_lab-notebook.md
-  - LM_monitors.md
-  - LM_screen-and-projector.md
-  - LM_tuning.md
+  - Aquisition.md
+  - Audio-mixer.md
+  - Beyond-compare.md
+  - Check-channels.md
+  - Eye-tracker.md
+  - File-naming.md
+  - HPI.md
+  - Lab-notebook.md
+  - Monitors.md
+  - Screen-and-projector.md
+  - Tuning.md
