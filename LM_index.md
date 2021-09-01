@@ -5,7 +5,7 @@
 
 </center>
 
-**[Acquisition](LM_acquisition)**
+**[Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_acquisition)**
 
 **[Audio mixer](#audio-mixer)**
 
