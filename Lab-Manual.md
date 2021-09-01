@@ -450,7 +450,7 @@ This shuts down all Firefox processes. Then open the notebook server and the not
 
 <div style="page-break-after: always; visibility: hidden"><br></div>
 
-# Maxfilter (scripts)
+# Maxfilter
 
 It is convenient to use a script to loop through your raw fif-files with MaxFilter. MaxFilter is installed on DANA.
 
