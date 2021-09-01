@@ -7,24 +7,24 @@
 
 **[Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_acquisition)**
 
-**[Audio mixer](#audio-mixer)**
+**[Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_audio-mixer)**
 
-**[BeyondCompare](#beyondcompare)**
+**[BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_beyond-compare)**
 
-**[Check channels](#check-channels)**
+**[Check channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_check-channels)**
 
-**[Eye-tracker](#eye-tracker)**
+**[Eye-tracker](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_eye-tracker)**
 
-**[File naming](#file-naming)**
+**[File naming](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_file-naming)**
 
-**[HPI](#hpi)**
+**[HPI](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_hpi)**
 
-**[Lab notebook](#lab-notebook)**
+**[Lab notebook](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_lab-notebook)**
 
-**[Maxfilter](#maxfilter)**
+**[Maxfilter](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_maxfilter)**
 
-**[Monitors](#monitors)**
+**[Monitors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_monitors)**
 
-**[Screen and projector](#screen-and-projector)**
+**[Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_screen-and-projector)**
 
-**[Tuning](#tuning)**
+**[Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_tuning)**
