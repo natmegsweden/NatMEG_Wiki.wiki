@@ -14,7 +14,7 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Screen-and-projector)
 * [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Tuning)
 
-##### [(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
+[(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
 
 ## Setting up data analysis
 * [Connect to Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute)
