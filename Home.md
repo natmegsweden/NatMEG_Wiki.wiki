@@ -7,7 +7,7 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [Check channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_check-channels)
 * [Eye-tracker](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_eye-tracker)
 * [File naming](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_file-naming)
-* [HPI](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_hpi)**
+* [HPI](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_hpi)
 * [Lab notebook](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_lab-notebook)
 * [Maxfilter](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_maxfilter)
 * [Monitors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_monitors)
