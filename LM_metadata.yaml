@@ -1,0 +1,33 @@
+
+metadata:
+  page-numbers: true
+  title: NatMEG Lab Manual
+  author: NatMEG
+  date: 2021-08-31
+
+variables:
+  documentclass: report
+  header-includes: |
+    \usepackage{fancyhdr}
+    \pagestyle{fancy}
+    \fancyhf{}
+    \lhead{\leftmark}
+    \cfoot{\thepage}
+
+
+pdf-engine: pdflatex
+toc: true
+toc-depth: 1
+
+input-files:
+  - LM_aquisition.md
+  - LM_audio-mixer.md
+  - LM_beyond-compare.md
+  - LM_check-channels.md
+  - LM_eye-tracker.md
+  - LM_file-naming.md
+  - LM_hpi.md
+  - LM_lab-notebook.md
+  - LM_monitors.md
+  - LM_screen-and-projector.md
+  - LM_tuning.md
