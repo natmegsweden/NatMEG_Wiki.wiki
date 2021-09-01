@@ -1,7 +1,6 @@
 Welcome to the NatMEG wiki, here you can find documentation for issues related to the NatMEG lab, including lab guides, the data analysis infrastructure (the Compute server), and tips for data analysis.
 
 ## Working in the lab
-##### [(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
 * [Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_acquisition)
 * [Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_audio-mixer)
 * [BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_beyond-compare)
@@ -14,6 +13,8 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [Monitors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_monitors)
 * [Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_screen-and-projector)
 * [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_tuning)
+
+##### [(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
 
 ## Setting up data analysis
 * [Connect to Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute)
