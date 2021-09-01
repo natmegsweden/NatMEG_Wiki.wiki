@@ -1,7 +1,6 @@
 ## [HOME](https://github.com/natmegsweden/NatMEG_Wiki/wiki)
 
 ## Working in the lab
-* [NatMEG Lab FAQ](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/NatMEG%20lab%20FAQ.pdf)
 * [NatMEG Lab Manual](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_index)
 
 ## Setting up data analysis
