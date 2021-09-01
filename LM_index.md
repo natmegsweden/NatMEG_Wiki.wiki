@@ -5,7 +5,7 @@
 
 </center>
 
-**[Acquisition](#acquisition)**
+**[Acquisition](LM_acquisition)**
 
 **[Audio mixer](#audio-mixer)**
 
