@@ -1,10 +1,21 @@
 Welcome to the NatMEG wiki, here you can find documentation for issues related to the NatMEG lab, including lab guides, the data analysis infrastructure (the Compute server), and tips for data analysis.
 
 ## Working in the lab
-<!-- * [NatMEG Lab FAQ (pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/NatMEG%20lab%20FAQ.pdf) -->
-<!-- * [Lab protocol example (docx download)](https://natmeg.se/services/MEG_protocol_template.docx) -->
-* [NatMEG Lab Manual](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_index)
+* [Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_acquisition)
+* [Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_audio-mixer)
+* [BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_beyond-compare)
+* [Check channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_check-channels)
+* [Eye-tracker](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_eye-tracker)
+* [File naming](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_file-naming)
+* [HPI](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_hpi)**
+* [Lab notebook](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_lab-notebook)
+* [Maxfilter](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_maxfilter)
+* [Monitors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_monitors)
+* [Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_screen-and-projector)
+* [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_tuning)
+
 * [NatMEG Lab Manual (pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
+
 ## Setting up data analysis
 * [Connect to Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute)
 * [Troubleshoot errors on Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Troubleshooting-errors-on-Compute)
