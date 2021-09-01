@@ -1,7 +1,19 @@
 ## [HOME](https://github.com/natmegsweden/NatMEG_Wiki/wiki)
 
 ## Working in the lab
-* [NatMEG Lab Manual](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_index)
+##### [(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
+* [Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_acquisition)
+* [Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_audio-mixer)
+* [BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_beyond-compare)
+* [Check channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_check-channels)
+* [Eye-tracker](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_eye-tracker)
+* [File naming](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_file-naming)
+* [HPI](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_hpi)
+* [Lab notebook](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_lab-notebook)
+* [Maxfilter](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_maxfilter)
+* [Monitors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_monitors)
+* [Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_screen-and-projector)
+* [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/LM_tuning)
 
 ## Setting up data analysis
 * [Connect to Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute)
