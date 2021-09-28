@@ -1,7 +1,9 @@
-If running into problems when installing rstanarm-dependencies the following works for V8 installation errors.
+# r-stan problems
+<u>Problem</>: issues installing rstan-dependencies
 
-#For Linux: download libv8 during installation
+<u>Solution</u>: Set static download of V8 library
 
-Sys.setenv(DOWNLOAD_STATIC_LIBV8=1)
+In R:
+> Sys.setenv(DOWNLOAD_STATIC_LIBV8=1)
 
-install.packages("V8")
+> install.packages("V8")
