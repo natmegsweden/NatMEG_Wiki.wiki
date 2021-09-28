@@ -18,12 +18,19 @@ Then you should get the correct trigger values in STI101 and can proceed as norm
 If you use **FieldTrip**, download the custom trial function ft_trialfun_neuromagSTI016fix from NatMEG's Github page (link). Copy/paste it into your FieldTrip directory in the folder ./fieldtrip/trialfun. Then when you read trials into FieldTrip, you must specify to use this trial function when reading data with ft_define_trial and ft_preprocessing.  The trial function will reconstruct STI101 from the split trigger channels and trigger values should be correct and you can proceed with your analysis as normal. For example, like this:
 
 > \# Read data with reconstructed STI101 triggers
-
+>
 > cfg = [];
+>
 > cfg.dataset             = fname;
+>
 > cfg.trialdef.prestim    = 1;            # Time before trigger
+>
 > cfg.trialdef.poststim   = 1;            # Time after trigger
+>
 > cfg.trialdef.eventtype  = 'STI101';
+>
 > cfg.trialfun            = 'ft_trialfun_neuromagSTI016fix';
+>
 > cfg                     = ft_definetrial(cfg);
+>
 > data                    = ft_preprocessing(cfg);
