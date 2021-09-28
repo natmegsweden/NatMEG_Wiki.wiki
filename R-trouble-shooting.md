@@ -1,5 +1,5 @@
 # r-stan problems
-<u>Problem</>: issues installing rstan-dependencies
+<u>Problem</u>: issues installing rstan-dependencies
 
 <u>Solution</u>: Set static download of V8 library
 
