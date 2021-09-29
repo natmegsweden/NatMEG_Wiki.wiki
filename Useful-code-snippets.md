@@ -1,6 +1,9 @@
 This is a list of pages with useful code snippets for data analysis to make life easier for everyone. Please add your own.
 
-## Matlab/Fieldtrip
+## General advice
+* [Estimate-data-rank (MNE-Py and FieldTrip)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Estimate-data-rank)
+
+## Matlab/FieldTrip
 * [Read split files into FieldTrip](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Read-split-files-into-FieldTrip)
 * [Ignore trials split between fif-files](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Ignore-trials-split-between-fif-files)
 * [Consistent filenames in loops](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Consistent-filenames-in-loops)
