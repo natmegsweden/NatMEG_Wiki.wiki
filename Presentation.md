@@ -6,4 +6,4 @@ For an extended manual on Presentation software, see [Neurobs help page](https:/
 1. Add the ports you want to your experiment
 2. Select the Response Device and configure the port settings
 
-![Port settings](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/pres_port_settings.jpg){width=500px}
+![Port settings](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/pres_port_settings.png){width=500px}
