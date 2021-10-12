@@ -11,6 +11,7 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [Lab notebook](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-notebook)
 * [Maxfilter](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Maxfilter)
 * [Monitors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Monitors)
+* [Presentation](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Presentation)
 * [Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Screen-and-projector)
 * [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Tuning)
 
