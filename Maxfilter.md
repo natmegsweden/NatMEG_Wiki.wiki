@@ -7,9 +7,9 @@ It is convenient to use a script to loop through your raw fif-files with MaxFilt
 2. Change the settings in the headers to match your desired processing pipeline.
 3. Make executable
   
-> chmod u+x *your_file_name.sh*
+`chmod u+x <your_file_name.sh>`
 
-> ! To check if the file is executable type ls -l *your_file_name.sh*
+> ! To check if the file is executable type `ls -l <your_file_name.sh`
 
 ## During measurement
 No action required
@@ -17,7 +17,7 @@ No action required
 ## After measurement
 1. Run your personalized maxfilter script (cd into correct folder)
 
-> ./*your_file_name.sh*
+`./<your_file_name.sh>`
 
 2. When analysis is done, upload to server
 
