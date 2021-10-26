@@ -43,7 +43,7 @@ Close head position tool
 
 ### HPI errors
 
-![HPI results](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-results_small.png)
+![HPI results](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-results_small.jpg)
 
 <u>Problem</u>: Errors with HPI. It gives an error message or Suggestion is redo HPI.
 
