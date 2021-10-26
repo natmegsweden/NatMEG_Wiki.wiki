@@ -9,7 +9,7 @@ To monitor head position, open a terminal and type:
 > mneHeadPos
 
 
-![HPI tool](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-tool.jpg){width=300px}
+![HPI tool](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-tool_small.jpg)
 
 The head position is read from the latest HPI fit. Click" Reload HPI" to update the view.
 
@@ -43,7 +43,7 @@ Close head position tool
 
 ### HPI errors
 
-![HPI results](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-results.png){width=400px}
+![HPI results](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-results_small.png)
 
 <u>Problem</u>: Errors with HPI. It gives an error message or Suggestion is redo HPI.
 
