@@ -2,7 +2,7 @@
 
 See figure below for an overview of how to control the sound mixer. The mixer should as default always be on. If it is switched off, use the on/off switch on the backside of the mixer to switch it back on.
 
-![Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/audio_mixer_marked.jpg){width=500px}
+![Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/audio_mixer_marked_small.jpg)
 
 A. Select input. Sound from Stimulus Computer (A) and/or Audiofile (B)
 
