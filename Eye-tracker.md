@@ -16,6 +16,7 @@
 
 3. Make sure you have the right configuration for your needs
 4. Adjust eye-tracker by moving the arm or by tilting the screen a bit.
+5. Make sure MISC-channels 1-6 are activated in Acquisition settings. This is where ET-data is stored.
 
 ## During measurement
 1. Monitor eye-positions
@@ -28,6 +29,14 @@
 ## After measurement
 1. Turn off eye-tracking software
 2. Remove eye-tracker and put back in box
+
+Eye-tracking data is saved accordingly:
+* MISC001 = X Left
+* MISC002 = Y Left
+* MISC003 = Pupil Left
+* MISC004 = X Right
+* MISC005 = Y Right
+* MISC006 = Pupil Right
 
 ## Issues
 
