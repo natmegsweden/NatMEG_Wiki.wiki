@@ -1,3 +1,5 @@
+# Presentation
+
 For an extended manual on Presentation software, see [Neurobs help page](https://www.neurobs.com/presentation/docs/index_html), this page is only fo NatMEG specific configurations.
 
 
