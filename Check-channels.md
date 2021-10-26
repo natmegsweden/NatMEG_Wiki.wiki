@@ -21,7 +21,7 @@ No action required
 
 Open: Menu -> Neuromag -> Squiddler
 
-![Squiddler](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/squiddler.jpg){width=500px}
+![Squiddler](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/squiddler_small.jpg)
 
 
 In Squiddler:
