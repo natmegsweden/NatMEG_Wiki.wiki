@@ -26,6 +26,7 @@ For an extended manual on Presentation software, see [Neurobs help page](https:/
 \blandscape
 \small
 
+## Ports overview
 |DIGITAL LINES|Port num|Port name|Port function|Comment|Bit line 1 |Bit line 2 |Bit line 3|Bit line 4|Bit line 5|Bit line 6|Bit line 7|Bit line 8|
 | -------- | --- | ------- | ----------- | -------------- |:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 |PCIe-6509|0|MEG (1-8) |Transmit: Event triggers to MEG acquisition system |Connects to STI101, lines 1-8 (STI001-008)|STI001|STI002|STI003|STI004|STI005|STI006|STI007|STI008|
