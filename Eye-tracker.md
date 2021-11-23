@@ -6,6 +6,8 @@ For details on how to set-up Eye-tracker consult the [User manual](https://natme
 - The screen
 - Eye-tracker
 
+You will also need some lines of code in your Presentation scripts to initiate the eye-tracker, start calibration procedure and start recording.
+
 ## Before measurement
 1. Put screen in correct position (see [Screen and projector](#screen-and-projector))
 2. Start eye-tracker software by pressing the letter  *t*  on the keyboard, then press enter
@@ -16,9 +18,12 @@ For details on how to set-up Eye-tracker consult the [User manual](https://natme
 
 > ! To start eye-tracker in simulation mode type *t -x* and press enter
 
-3. Make sure you have the right configuration for your needs
+3. Make sure you have the right configuration for your needs and that the corneal reflection (CR) and pupil thresholds are set.
 4. Adjust eye-tracker by moving the arm or by tilting the screen a bit.
 5. Make sure MISC-channels 1-6 are activated in Acquisition settings. This is where ET-data is stored.
+
+### Calibration and validation
+When participant is seated in the MSR, calibrate the system then validate your calibration.
 
 ## During measurement
 1. Monitor eye-positions
