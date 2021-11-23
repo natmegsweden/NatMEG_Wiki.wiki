@@ -1,6 +1,6 @@
 # Eye-tracker
 
-For details on how to set-up Eye-tracker consult the [User manual](https://natmeg.se/onewebmedia/EL1000_UserManual_1.52.pdf)
+For details on how to set-up Eye-tracker consult the [User manual](https://natmeg.se/onewebmedia/EL1000_UserManual_1.52.pdf) which is also available in the locker behind the MSR-cabinet.
 
 ## Equipment required
 - The screen
