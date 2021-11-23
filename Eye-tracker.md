@@ -1,5 +1,7 @@
 # Eye-tracker
 
+For details on how to set-up Eye-tracker consult the [User manual](http://sr-research.jp/support/EyeLink%201000%20User%20Manual%201.5.0.pdf)
+
 ## Equipment required
 - The screen
 - Eye-tracker
