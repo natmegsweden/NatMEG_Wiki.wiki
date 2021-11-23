@@ -49,3 +49,6 @@ Eye-tracking data is saved accordingly:
 
 ### The eye-tracking program is beeping and blinking
 The eye-tracker has been disconnected from the cables in the MSR. Reconnect the eye-tracker or close the eye-tracking program.
+
+### Eyes look blurry and the pupils are not detected.
+Check that the participant's hands or paddings are not blocking the camera.
