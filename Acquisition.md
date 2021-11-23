@@ -12,6 +12,8 @@ Open: Menu -> Neuromag -> Acquisition
 3. Add participant (as Patient)
 4. Load preparation
 
+> Always load the settings again, after loading preparation. If the same settings are not applied on the digitisation computer settings are unloaded.
+
 ## During measurement
 
 Use acquisition to handle the recording
