@@ -32,15 +32,16 @@ Click open. A terminal will pop up. Enter your username and password. You are no
 
 ## Create a new VNC session
 When connected to “compute”, you must create a new VNC session (not to confuse with VPN). You do this in the terminal:
-a. Type: `vncserver –geometry 2560x1340`. Choose a geometry, i.e. screen resolution, that works with your own monitor.
-b. Note the session number you get in return and use this to connect to your VNC session later.
+
+1. Type: `vncserver –geometry 2560x1340`. Choose a geometry, i.e. screen resolution, that works with your own monitor.
+2. Note the session number you get in return and use this to connect to your VNC session later.
 
 ![VNC](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect02.png)
 
-c. Type `vncserver –list` to see your active VNC sessions. Type `vncserver –kill :N` to close a server, where `N` is the server's number, e.g. `compute:20` in the picture above. For example, if you want to change the geometry of the window later on.
+3. Type `vncserver –list` to see your active VNC sessions. Type `vncserver –kill :N` to close a server, where `N` is the server's number, e.g. `compute:20` in the picture above. For example, if you want to change the geometry of the window later on.
 
 ### Configure connection for future conncection.
-Open a new PuTTY. Go to the tab  Connection -> SSH -> Tunnels. Add “Source port” as `59XX` where XX is the number of your VNC server, e.g. 5907. Add “Destination” as `localhost:59XX` where XX is the number of your VNC server (see picture below). Click “Add”.
+Open a new PuTTY. Go to the tab  Connection -> SSH -> Tunnels. Add “Source port” as `59XX` where XX is the number of your VNC server, e.g. 5902. Add “Destination” as `localhost:59XX` where XX is the number of your VNC server (see picture below). Click “Add”.
 
 ![PuTTy](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect03.png)
  
@@ -50,7 +51,7 @@ Go to the tab Connection -> SSH -> X11. Make sure “Enable X11 forwarding” is
 
 Before proceeding, go back to the first tab and save the settings.
 
-Next, open the VNC client. If you set X11 forwarding, as described above, connect to “Remote Host” `localhost:0`. If not, connect using your username + the IP address to compute (130.229.40.51) + an index (59) + your VNC session id. (If you get a one-digit VNC id back, e.g. 2, your id is 02 (so you get `:5902`).
+Next, open the VNC client. If you set X11 forwarding, as described above, connect to “Remote Host” `localhost:0`. If not, connect using your username + the IP address to compute (130.229.40.51) + an index (59) + your VNC session id. (If you get a one-digit VNC id back, e.g. 4, your id is 04 (so you get `:5904`).
 
 ![VNC](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect05.png)
  
