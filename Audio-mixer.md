@@ -64,3 +64,16 @@ Remember to press the correct talkback button when communicating the the partici
 - Make sure that the MSR monitor (the big loudspeaker on top of the Stimulation Cabinet) is switched on. The on/off switch is on the backside of the MSR monitor. The light in the logo on the front of the monitor will be on when the monitor is turned on.
 - Make sure that you are using the correct talkback option; i.e. using the sound tube talkback when using the sound tubes.
 - Make sure that the sound mixer is turned on. The sound also go through the video mixer; make sure that the video mixer is also turned on. Buttons on the video mixer have a red light when they are turned on. There is a small on/off switch on the back of the video mixer to turn it back on if it has been turned off.
+
+### Nothing is working, is there another way?
+
+Yes, you can use the built in Triux system intercom. Do the following.
+
+> !If the microphone is not plugged in find it and plug it in on the side of the MEG. 
+
+1. Dial 11 on the intercom. A two-way communication is no open.
+2. Press and hold T (for a few seconds) to turn off the microphone in the control room. The MSR microphone should still be on.
+3. To temporarily open the microphone hold T and speak. Alternatively, to turn on the microphone permanently press T briefly.
+4. To close the intercom press X.
+
+
