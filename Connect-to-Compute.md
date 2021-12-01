@@ -17,31 +17,37 @@ If you do not have a VPN connection to KI, you need to set this up first. This i
 
 When you are on KI's network—either by remote or physically present at KI—you can connect to Compute.
 
-## Establish a connection to Compute
-If you have not connected to Compute before, you will need to do an initial setup to create the VNC server. First, you need an **SSH client** (e.g. PuTTy if on PC www.putty.org) and a **VNC client** (e.g. SSVNC, https://sourceforge.net/projects/ssvnc/files/ssvnc/1.0.29 or TightVNC Viewer, www.tightvnc.com/download.php).
+## Setup a connection to Compute
+If you have not connected to Compute before, you will need to do an initial setup.
+
+If working on a Windows computer, you first need an **SSH client** (e.g. PuTTy if on PC www.putty.org) and a **VNC client** (e.g. SSVNC, https://sourceforge.net/projects/ssvnc/files/ssvnc/1.0.29 or TightVNC Viewer, www.tightvnc.com/download.php). Linux and Mac computers already support SSH. Mac computers also come with a VNC client already installed.
 
 Once you have this in place, you can connect to compute and create a VNC session.
 
 Follow this procedure to set up the VNC connection to Compute:
 
-Open PuTTy. On the main tab enter “Host Name (or IP address)” as `compute.natmeg.se` or `130.229.40.51`. Use port `22` (typically the default), as shown below:
+**Windows:** Open PuTTy. On the main tab enter “Host Name (or IP address)” as `compute.natmeg.se` or `130.229.40.51`. Use port `22` (typically the default), as shown below:
 
 ![PuTTy](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect01.png)
 
 Click open. A terminal will pop up. Enter your username and password. You are now connected to Compute.
 
+**Linux/Mac:** Open a new terminal window and type: `ssh username@compute.natmeg.se`, where `username `is your personal username. Enter your password when asked. You are now connected to Compute.
+
 ## Create a new VNC session
 When connected to “compute”, you must create a new VNC session (not to confuse with VPN). You do this in the terminal:
 
-1. Type: `vncserver –geometry 2560x1340`. Choose a geometry, i.e. screen resolution, that works with your own monitor.
+1. Type: `vncserver` to open a new VNC server. If you want the remote session window to be of a certain size, add a geometry flag, e.g. `vncserver –geometry 2560x1340. Choose a geometry, i.e. screen resolution, that works with your own monitor.
 2. Note the session number you get in return and use this to connect to your VNC session later.
 
 ![VNC](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect02.png)
 
 3. Type `vncserver –list` to see your active VNC sessions. Type `vncserver –kill :N` to close a server, where `N` is the server's number, e.g. `compute:20` in the picture above. For example, if you want to change the geometry of the window later on.
 
-### Configure connection for future conncection.
-Open a new PuTTY. Go to the tab  Connection -> SSH -> Tunnels. Add “Source port” as `59XX` where XX is the number of your VNC server, e.g. 5902. Add “Destination” as `localhost:59XX` where XX is the number of your VNC server (see picture below). Click “Add”.
+The first time you create a VNC server you should be asked to create a password for the VNC sessions. Note that this password is only for the VNC and is different from the password you need to gain access to Compute. If you are not explicitly asked to create a password, type `vncpasswd` in the terminal to add/edit your VNC password. Please create a [secure password](https://vpnoverview.com/internet-safety/secure-browsing/secure-passwords/). You will use the password every time you open the VNC window.
+
+### Configure connection for future connection.
+**Windows:** Open a new PuTTY. Go to the tab  Connection -> SSH -> Tunnels. Add “Source port” as `59XX` where XX is the number of your VNC server, e.g. 5902. Add “Destination” as `localhost:59XX` where XX is the number of your VNC server (see picture below). Click “Add”.
 
 ![PuTTy](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect03.png)
  
@@ -51,18 +57,34 @@ Go to the tab Connection -> SSH -> X11. Make sure “Enable X11 forwarding” is
 
 Before proceeding, go back to the first tab and save the settings.
 
-Next, open the VNC client. If you set X11 forwarding, as described above, connect to “Remote Host” `localhost:0`. If not, connect using your username + the IP address to compute (130.229.40.51) + an index (59) + your VNC session id. (If you get a one-digit VNC id back, e.g. 4, your id is 04 (so you get `:5904`).
+Next, open the VNC client. If you set X11 forwarding, as described above, connect to “Remote Host” `localhost:0`. If not, connect using your username + the IP address to compute (130.229.40.51) + an index (59) + your VNC session number. If you get a one-digit VNC session, e.g. 4, your id is 04 (so you get `:5904`).
 
 ![VNC](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect05.png)
- 
-The first time you connect to your VNC session on compute, you will be prompted for an extra security password. Create a secure password that you can remember. You will use the password every time you open the VNC window.
 
 You now have a remote window connected to compute.
+
+**Mac:** Open a new terminal and reconnect to Compute with SSH with the following command: `ssh username@compute.natmeg.se -L 59XX:localhost:59XX` where you replace `username` with your personal username and `XX` is your VNC session number. If you get a one-digit VNC id back, e.g. 4, your id is 04 (so you get `:5904`).
+
+Then go to the Mac menu "Go" and click "Connect to Server...". Enter the address as `vnc://localhost:59XX` where `XX` is your VNC session number.
+
+You should now have a remote window connected to compute.
 
 > If you experience a black screen with an error when you connect, see [here](https://github.com/natmegsweden/NatMEG_Wiki/wiki/VNC-black-screen-error).
 
 ## Connect to compute with VNC
 Once the setup is complete, you connect to the servers like this:
+
+**Windows:**
+
 1. Open PuTTy. If you saved the settings (as instructed above), click “Open”. Then enter your username and password. 
 2. When connected to the server, open your VNC viewer. Then enter your username and password.
 
+**Mac:**
+
+1. Open a terminal and connect with SSH to Compute with the following command: `ssh username@compute.natmeg.se -L 59XX:localhost:59XX` where you replace `username` with your personal username and `XX` is your VNC session number
+2. In the Mac menu "Go" and click "Connect to Server...". Enter the address as `vnc://localhost:59XX` where `XX` is your VNC session number.
+
+## Close VNC server
+You can leave your VNC session running between uses and reuse the same session number. However, if you know that you will not use Compute resources in a while (e.g. over a vacation or similar), we appreciate if you close your open VNC servers. 
+
+To close a VNC server, connect to Compute and in the terminal write `vncserver -kill :XX` where `XX` is your VNC session number.
