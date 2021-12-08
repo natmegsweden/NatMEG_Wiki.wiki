@@ -69,7 +69,9 @@ Remember to press the correct talkback button when communicating the the partici
 
 Yes, you can use the built in Triux system intercom. Do the following.
 
-> !If the microphone is not plugged in find it and plug it in on the side of the MEG. 
+![Intercom](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/intercom.png)
+
+> ! If the microphone is not plugged in find it and plug it in on the side of the MEG. 
 
 1. Dial 11 on the intercom. A two-way communication is no open.
 2. Press and hold T (for a few seconds) to turn off the microphone in the control room. The MSR microphone should still be on.
