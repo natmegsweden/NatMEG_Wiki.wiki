@@ -67,6 +67,8 @@ You now have a remote window connected to compute.
 
 Then go to the Mac menu "Go" and click "Connect to Server...". Enter the address as `vnc://localhost:59XX` where `XX` is your VNC session number.
 
+> Or use VNC Viewer and connect to localhost:XX
+
 You should now have a remote window connected to compute.
 
 > If you experience a black screen with an error when you connect, see [here](https://github.com/natmegsweden/NatMEG_Wiki/wiki/VNC-black-screen-error).
