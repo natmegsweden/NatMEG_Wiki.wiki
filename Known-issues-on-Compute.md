@@ -1,4 +1,4 @@
-This is a list of know errors with common data analysis software and tools on Compute.
+This is a list of know errors with common data analysis software and tools on Compute. For general errors on Compute not related to specific toolboxes see [here](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Troubleshooting-errors-on-Compute).
 
 ## FieldTrip
 * Plots, especially source plots, takes a long time to plot. Solution: be patient!
