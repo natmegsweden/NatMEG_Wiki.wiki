@@ -48,6 +48,7 @@ Remember to press the correct talkback button when communicating the the partici
 <u>Problem</u>: sound from the Stimulation Computer, Audiofile, or talkback does not appear inside the MSR
 
 <u>Solution</u>: Do the following
+
 - Check that the sound on the Stimulation Computer is on and at full volume.
 - Make sure that the correct input is selected (A in the figure above).
 - Make sure that the correct output is selected (B or C in the figure above).
@@ -61,6 +62,7 @@ Remember to press the correct talkback button when communicating the the partici
 > ! Your participant should, at all times, be able to speak to you. As the first thing, after you have positioned the participant in the scanner and left the MSR, you must test that the participant can hear you and you can hear them.
 
 <u>Solution</u>: Do the following
+
 - Make sure that the MSR monitor (the big loudspeaker on top of the Stimulation Cabinet) is switched on. The on/off switch is on the backside of the MSR monitor. The light in the logo on the front of the monitor will be on when the monitor is turned on.
 - Make sure that you are using the correct talkback option; i.e. using the sound tube talkback when using the sound tubes.
 - Make sure that the sound mixer is turned on. The sound also go through the video mixer; make sure that the video mixer is also turned on. Buttons on the video mixer have a red light when they are turned on. There is a small on/off switch on the back of the video mixer to turn it back on if it has been turned off.
@@ -71,11 +73,9 @@ Yes, you can use the built in Triux system intercom. Do the following.
 
 ![Intercom](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/intercom.png)
 
-> ! If the microphone is not plugged in find it and plug it in on the side of the MEG. 
+> ! If the microphone is not plugged in find it and plug it in on the side of the MEG.
 
 1. Dial 11 on the intercom. A two-way communication is no open.
 2. Press and hold T (for a few seconds) to turn off the microphone in the control room. The MSR microphone should still be on.
 3. To temporarily open the microphone hold T and speak. Alternatively, to turn on the microphone permanently press T briefly.
 4. To close the intercom press X.
-
-
