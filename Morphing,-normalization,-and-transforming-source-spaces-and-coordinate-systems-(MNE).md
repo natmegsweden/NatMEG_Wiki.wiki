@@ -3,9 +3,9 @@ This page is various quick guides to normalization of source estimates with MNE-
 ## Read labels from standard atlas
 In MNE you transform atlas from fsaverage to subject anatomy. The advantage is that Freesurfer comes with several standard atlases that is already transformed to individual anatomy as part of the standard Freesurfer pipeline. Just read the labels:
 
-``Python
+````Python
 labels = mne.read_labels_from_annot(subj, parc=atlas, subjects_dir=subjects_dir, hemi=hemi)
-``
+````
 
 If you want to use atlases that are not part of Freesurfer as a default, you need to add them to Freesurfer first: see this [example script](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/example_scripts/add_annot.sh).
 
