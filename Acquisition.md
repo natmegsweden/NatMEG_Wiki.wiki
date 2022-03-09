@@ -9,6 +9,7 @@ Open: Menu -> Neuromag -> Acquisition
 
 1. Load project
 2. Load settings
+> If you use STI channels it is recommended that you add all STI channels, even if you only use some of them. This is because of how the composite channels (STI101, STI102) is configured.
 3. Add participant (as Patient)
 4. Load preparation
 
