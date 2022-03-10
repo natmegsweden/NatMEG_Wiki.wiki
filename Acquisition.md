@@ -44,4 +44,4 @@ Use acquisition to handle the recording
 1. Check that the correct setting is loaded (File -> Load Settings). See if the missing channels are still missing.
 2. Close and re-open Acquisition Programs (remember to save preparations if you have already begun).
 3. Restart Acquisition Programs. You find this option under the Neuromag top menu, "Maintenance". (Menu -> Neruomag -> Maintenance -> Restart  Acquisition). A terminal will pop up—type y to confirm. The restart might take a couple of minutes. Once the restart has completed, you need to restart Acquisition and also launch the Tuner and reload the current tunings you are using.
-4. If none of the above works, you will need to do a "hard reset". Open the text-file "hard reset" and follow the instructions
+4. If none of the above works, you will need to do a "hard reset". Open the text-file "hard reset" and follow the instructions. Wait a few minutes and then restart Acquisition according to 3.
