@@ -5,7 +5,7 @@ Acquisition is the main program you need for running the MEG-recording.
 ## Before measurement
 
 Open: Menu -> Neuromag -> Acquisition
-
+> ! Always check for error messages in the top and check that gantry position is automatically detected. If not, se [How to restart acquisition](#how-to-restart-acquisition)
 
 1. Load project
 2. Load settings
