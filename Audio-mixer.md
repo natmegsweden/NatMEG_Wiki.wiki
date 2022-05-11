@@ -4,21 +4,19 @@ See figure below for an overview of how to control the sound mixer. The mixer sh
 
 ![Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/audio_mixer_marked_small.jpg)
 
-A. Select input. Sound from Stimulus Computer (A) and/or Audiofile (B)
+A. Select input. Sound from  Audiofile (3/4) and/or Stimulus Computer (5/6)
 
 B. Select the MSR backpanal loudspeakers as output and adjust the volume.
 
-C. Select the sound tubes as output.
+C. Select the Control Room speakers (the small speakers next to the mixer) as output. Soundtubes always recieve sound.
 
-D. Select the Control Room speakers (the small speakers next to the mixer) as output.
-
-E. Talkback. Hold down either button to use the mixer to speak to the participant inside the MSR.
+D. Talkback. Hold down either button to use the mixer to speak to the participant inside the MSR.
    - Left button: speak though sound tubes.
    - Right button: speak though the backpanel speakers.
 
-F. Microphone for talkback.
+E. Microphone for talkback.
 
-G. Volume adjustment
+F. Main volume adjustment
 
 ## Before measurement
 
