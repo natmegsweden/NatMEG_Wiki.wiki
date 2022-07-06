@@ -9,7 +9,7 @@ The error seems to be due to Anaconda/Python initiation, which messes with the V
 Open PuTTy to connect to Compute as [usual](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute). Then in terminal edit .bash_profile (the file that is executed when you log in with SSH) so it does not call .bashrc (the file that is executed every time you open a new terminal window).
 
 To edit the file:
-1. Type `vim .bashrc`. 
+1. Type `vim .bash_profile`. 
 2. Type `i` to enter edit mode.
 3. Replace the lines 
 
