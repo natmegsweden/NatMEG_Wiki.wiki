@@ -11,17 +11,20 @@ Open PuTTy to connect to Compute as [usual](https://github.com/natmegsweden/NatM
 To edit the file:
 1. Type `vim .bash_profile`. 
 2. Type `i` to enter edit mode.
-3. Replace the lines 
+3. Replace the lines:
 
->if [ -f ~/.bashrc ]; then <br>
->        . ~/.bashrc<br>
->fi
-
+````bash
+if [ -f ~/.bashrc ]; then
+        . ~/.bashrc
+fi
+````
 with 
 
->if [ -f /etc/bashrc ]; then<br>
->        . /etc/bashrc<br>
->fi
+````bash
+if [ -f /etc/bashrc ]; then
+        . /etc/bashrc
+fi
+````
 4. Press `Esc` to exit edit mode and then type `:wq!` to exit.
 
 You should now be able to open the VNC viewer. If not, try to kill the VNC server (`vncserver -kill :X` where `X` is your VNC number) and start a new vncserver.
