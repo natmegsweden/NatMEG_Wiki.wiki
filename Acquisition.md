@@ -11,9 +11,11 @@ Open: Menu -> Neuromag -> Acquisition
 2. Load settings
 > If you use STI channels it is recommended that you add all STI channels, even if you only use some of them. This is because of how the composite channels (STI101, STI102) is configured.
 3. Add participant (as Patient)
-4. Load preparation
 
-> Always load the settings again, after loading preparation. If the same settings are not applied on the digitisation computer settings are unloaded.
+> Do Digitisation (save preparation) see ###
+
+4. Load preparation
+5. Always load the settings again, after loading preparation. If the same settings are not applied on the digitisation computer settings are unloaded.
 
 ## During measurement
 
