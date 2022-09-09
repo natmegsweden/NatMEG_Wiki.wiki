@@ -5,6 +5,7 @@
 * [Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Audio-mixer)
 * [BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Beyond-compare)
 * [Check channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Check-channels)
+* Digitisation (TBA)
 * [Eye-tracker](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Eye-tracker)
 * [File naming](https://github.com/natmegsweden/NatMEG_Wiki/wiki/File-naming)
 * [HPI](https://github.com/natmegsweden/NatMEG_Wiki/wiki/HPI)
@@ -14,6 +15,8 @@
 * [Presentation](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Presentation)
 * [Screen and projector](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Screen-and-projector)
 * [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Tuning)
+
+[(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
 
 ## Working on the server
 * [Connect to Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute)
