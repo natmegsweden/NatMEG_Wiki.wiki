@@ -6,9 +6,17 @@
 
 ## Known issues on Compute
 
-This is a list of know errors with common data analysis software and tools on Compute. 
+This is a list of common errors and bugs that have been encountered on Compute and the solution to fix or circumvent it.
 
-For general errors on Compute not related to specific toolboxes see [here](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Troubleshooting-errors-on-Compute).
+Please add if you frequently encounter a bug that is not on the list or if you know the solution to an issue not yet solved.
+
+* [Black screen when starting VNC viewer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/VNC-black-screen-error)
+* [VNC connection is dead or cannot be closed](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Close-VNC-connection#close-vnc-connection-errors)
+* [Pop-op asking for authentification for update](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connection-error---pop-op-asking-for-authentification-for-update)
+* [Terminal does not open](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Terminal-does-not-open)
+* [Alt-key does not work from vncserver window](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Alt-key-does-not-work-from-vncserver-window)
+
+## Know errors with common data analysis software and tools on Compute. 
 
 ### FieldTrip
 * Plots, especially source plots, takes a long time to plot. Solution: be patient!
