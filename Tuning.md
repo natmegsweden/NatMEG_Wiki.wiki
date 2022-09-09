@@ -28,4 +28,4 @@ No action required
 
 > ! The tuning procedure takes up to 15 min. Make sure that you have enough time to run the tuning procedure and always check the tuning well in advance before your participant arrives.
 
-> ! If channels are missing, you might have to restart Acquisition (see this [Acquisition section](#acquisition)) before continuing with the tuning or call for assistance.
+> ! If sensors are missing, they are usually at a too high noise level. Ctrl-click on very noisy (or missing) sensors and heat via the menu. If many sensors are missing you can heat all sensors (this takes a couple of minutes). If problem remains, you might have to restart Acquisition (see this [Acquisition section](#acquisition)) before continuing with the tuning or call for assistance.
