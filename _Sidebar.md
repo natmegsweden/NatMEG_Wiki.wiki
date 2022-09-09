@@ -23,7 +23,6 @@
 ## Data analysis
 * [Set up MNE-Python on Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-MNE-Python-on-Compute)
 * [Set up FieldTrip on Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-FieldTrip-on-Compute)
-
-## Data analysis
 * [General tips for data analysis](https://github.com/natmegsweden/meeg_course/blob/master/tutorial_00_tips_for_writing_scripts.md)
 * [Useful code snippets](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Useful-code-snippets)
+* [more...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/working-on-the-server)
