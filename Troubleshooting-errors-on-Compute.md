@@ -6,5 +6,6 @@ Please add if you frequently encounter a bug that is not on the list or if you k
 * [VNC connection is dead or cannot be closed](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Close-VNC-connection#close-vnc-connection-errors)
 * [Pop-op asking for authentification for update](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connection-error---pop-op-asking-for-authentification-for-update)
 * [Terminal does not open](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Terminal-does-not-open)
+* [Alt-key does not work from vncserver window](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Alt-key-does-not-work-from-vncserver-window)
 
 There is also a page on known errors related to specific data analysis toolboxes [here](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Known-issues-on-Compute).
