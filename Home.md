@@ -5,6 +5,7 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Audio-mixer)
 * [BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Beyond-compare)
 * [Check channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Check-channels)
+* Digitisation 
 * [Eye-tracker](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Eye-tracker)
 * [File naming](https://github.com/natmegsweden/NatMEG_Wiki/wiki/File-naming)
 * [HPI](https://github.com/natmegsweden/NatMEG_Wiki/wiki/HPI)
