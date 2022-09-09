@@ -7,7 +7,6 @@ Tuning is not always needed, but recommend at least for the first measure of the
 3. Click file -> load tuning. A message will pop up asking if you want to read the default state tuning. Click ok.
 
 > ! Optionally, you can click "measure noise" before loading the tuning and again after loading the tuning to see the noise level.
-
 > The average noise level should be around 2.5-2.7.
 
 4. When at a satisfactory noise level, stop and save tuning (overwrite default tuning).
