@@ -8,7 +8,10 @@ Tuning is not always needed, but recommend at least for the first measure of the
 
 > ! Optionally, you can click "measure noise" before loading the tuning and again after loading the tuning to see the noise level.
 
-> The average noise level should be around 2.6-2.7.
+> The average noise level should be around 2.5-2.7.
+
+4. When at a satisfactory noise level, stop and save tuning (overwrite default tuning).
+5. Exit the Tuner (has to be done via the File menu)
 
 ## During measurement
 No action required
