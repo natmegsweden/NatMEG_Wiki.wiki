@@ -1,1 +1,1 @@
-text here
+Brüel & Kjaer sound level meter 2235. S/N: 1853691.
