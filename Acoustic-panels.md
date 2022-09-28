@@ -14,7 +14,7 @@ Flame retardant according to the ASTM E84 - Class 1
 
 ## Clearsonic S2466x2 Sorber
 
-Dimension (folded out): 1670 x 609 x 38 mm  
+Dimension: 1670 x 609 x 38 mm  
 
 ![image](https://user-images.githubusercontent.com/61236646/192756986-90d5ee47-de49-4c75-835e-26d4b2ed9863.png)
 
