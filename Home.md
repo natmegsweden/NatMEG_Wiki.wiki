@@ -31,5 +31,6 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [more...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/data-analysis)
 
 ## Lab Hardware
-
+* [B&K sound level meter and accessories](https://github.com/natmegsweden/NatMEG_Wiki/wiki/B&K-Sound-level-meter)  
+* [Acoustic panels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Acoustic-panels)
 * [more...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-hardware)
