@@ -29,3 +29,7 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [General tips for data analysis](https://github.com/natmegsweden/meeg_course/blob/master/tutorial_00_tips_for_writing_scripts.md)
 * [Useful code snippets](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Useful-code-snippets)
 * [more...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/data-analysis)
+
+## Lab Hardware
+
+* [more...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-hardware)
