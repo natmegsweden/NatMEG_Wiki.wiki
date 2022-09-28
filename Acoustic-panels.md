@@ -1,8 +1,8 @@
 ## t.akustik PET Ceiling Absorber 120 WH
 
-Manufacturers specification:
-Absorption NRC = 0.95
-Density: approx. 50 kg/m3
+Manufacturers specification:  
+Absorption NRC = 0.95  
+Density: approx. 50 kg/m3  
 Material: PET fleece
 Dimensions (H x W x D): 1200 x 600 x 50 mm
 Weight: 2.5 kg
