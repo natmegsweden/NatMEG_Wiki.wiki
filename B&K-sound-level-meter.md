@@ -10,4 +10,4 @@ S/N: 1832705
 
 Use coupled to sound level meter to measure sound level in soundtubes. Not suited for measuring levels in free field (i.e from speakers).
 
-![BK4152](https://user-images.githubusercontent.com/61236646/192974997-2d41578d-9830-4ce9-a3c5-6131244ac89c.jpeg)
+![BK4152_s](https://user-images.githubusercontent.com/61236646/192976061-95da77e3-774d-44ed-bf6e-6909c0d6b6e2.jpeg)
