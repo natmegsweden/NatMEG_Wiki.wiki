@@ -4,7 +4,7 @@
 
 [Electroencephalography (EEG)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/EEG-specs)
 
-[Bio channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/biochannels-specs)
+[Bio channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Biochannels-specs)
 
 [Magnetically Shielded Room (MSR)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/MSR-specs)
 
