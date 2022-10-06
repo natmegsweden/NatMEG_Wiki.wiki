@@ -84,4 +84,4 @@ Loaded with 8 premium MIDAS designed microphone preamps the ADA8200 provides dyn
 * THD: 0.008
 * Crosstalk: -87 dB
 
-[Specs (pdf)](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/ADA8200_QSG_WW.pdf)
+[Quick Start guide (download pdf)](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/ADA8200_QSG_WW.pdf)
