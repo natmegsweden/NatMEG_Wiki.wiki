@@ -1,5 +1,5 @@
 ## ULTRAGAIN DIGITAL ADA8200
-S/N:
+S/N: -
 
 There are two ULTRAGAIN DIGITAL ADA8200 in the lab, one in the Stimulus cabinet (Unit A) and one in the MSR cabinet (Unit B). They are connected to each other via an 8-channel ADAT link.
 
