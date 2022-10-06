@@ -1,12 +1,12 @@
 ## Core system
 
-[Magnetoencephalography (MEG)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/MEG-specs.md)
+[Magnetoencephalography (MEG)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/MEG-specs)
 
-[Electroencephalography (EEG)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/EEG-specs.md)
+[Electroencephalography (EEG)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/EEG-specs)
 
-[Bio channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/biochannels-specs.md)
+[Bio channels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/biochannels-specs)
 
-[Magnetically Shielded Room (MSR)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/MSR-specs.md)
+[Magnetically Shielded Room (MSR)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/MSR-specs)
 
 ## Audio Equipment
 
