@@ -12,13 +12,19 @@
 
 ## Audio Equipment
 
+<<<<<<< HEAD
 [SoundTubes](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Soundtubes-specs)
+=======
+[Earphones](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Soundtubes-specs)
+>>>>>>> d7419be7b234ffb759509ad50596736957b116f7
 
 [Speakers](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Speakers-specs)
 
 [AudioFile](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Audiofile-specs)
 
-[B&K sound level meter and accessories](https://github.com/natmegsweden/NatMEG_Wiki/wiki/B&K-Sound-level-meter-specs)  
+[B&K sound level meter and accessories](https://github.com/natmegsweden/NatMEG_Wiki/wiki/B&K-Sound-level-meter-specs)
+
+[Sound tube speaker KAR AUD1c](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Sound-tube-speaker---KAR-ADU1c)
 
 [Acoustic panels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Acoustic-panels-specs)
 
