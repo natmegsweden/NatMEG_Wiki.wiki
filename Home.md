@@ -31,6 +31,7 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [more...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/data-analysis)
 
 ## Lab Hardware
-* [B&K sound level meter and accessories](https://github.com/natmegsweden/NatMEG_Wiki/wiki/B&K-Sound-level-meter-specs)  
-* [Acoustic panels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Acoustic-panels)
+* [Magnetoencephalography (MEG)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/MEG-specs)
+* [SoundTubes](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Soundtubes-specs)
+* [Electric Nerve stimulator](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Electric-nerve-specs)
 * [more...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-hardware)
