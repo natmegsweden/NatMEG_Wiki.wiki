@@ -12,11 +12,7 @@
 
 ## Audio Equipment
 
-<<<<<<< HEAD
 [SoundTubes](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Soundtubes-specs)
-=======
-[Earphones](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Soundtubes-specs)
->>>>>>> d7419be7b234ffb759509ad50596736957b116f7
 
 [Speakers](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Speakers-specs)
 
