@@ -20,12 +20,13 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 
 ## Working on the server
 * [Connect to Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute)
-* [Guide for setting up Freesurfer on Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Guide-for-setting-up-Freesurfer-on-Compute)
-* [known issues and more ...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/working-on-the-server)
+* [Known issues and more ...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/working-on-the-server)
 
 ## Data analysis
 * [Set up MNE-Python on Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-MNE-Python-on-Compute)
 * [Set up FieldTrip on Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-FieldTrip-on-Compute)
+* [Set up Freesurfer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Guide-for-setting-up-Freesurfer-on-Compute).
+* [Guide for installing R/Rstudio](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Guide-for-setting-up-R-and-RStudio-on-Compute).
 * [General tips for data analysis](https://github.com/natmegsweden/meeg_course/blob/master/tutorial_00_tips_for_writing_scripts.md)
 * [Useful code snippets](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Useful-code-snippets)
 * [more...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/data-analysis)
