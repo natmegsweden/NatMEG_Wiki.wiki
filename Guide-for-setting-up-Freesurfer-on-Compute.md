@@ -1,11 +1,12 @@
 Freesurfer for doing surface-based segmentation and parcellation (e.g. used to create cortical sheets for MNE) is already installed in NatMEG's Compute server. To use Freesurfer, you need to configure your user account and set up the correct paths for your project.
 
+
 ## Setup Freesurfer
 
-Freesurfer is found in `/opt/freesurfer`. To configure Freesufer run the following code (or add it to your `.bashrc` configuration to run every time you start a terminal):
+Freesurfer is found in `/opt/freesurfer/7.2.0-1`. To configure Freesufer run the following code (or add it to your `.bashrc` configuration to run every time you start a terminal):
 
 ````{bash}
-export FREESURFER_HOME=/opt/freesurfer
+export FREESURFER_HOME=/opt/freesurfer/7.2.0-1
 source $FREESURFER_HOME/SetUpFreeSurfer.sh
 ````
 Now you are ready to use Freesurfer.
