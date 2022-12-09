@@ -1,5 +1,7 @@
 # HPI
 
+**This page explain troubleshooting of HPIs during the recording, see [Digitization](Digitization-hpi) for HPI placement during the preparation.**
+
 ## Before measurement
 1. Check so that the correct HPI preparation is loaded
 2. Remember to check  **cHPI**  in the Acquisition window

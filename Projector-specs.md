@@ -6,6 +6,6 @@ In standard settings (16:9 ratio, 1920x1080 resolution, 120 fps, 100 cm distance
 
 Presenting a white picture on the screen gives 100 lumen on screen, 30 lumen at eye position.
 
-The visual stimulation is typically controlled via [Neurobs Presentation](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Presentation), in which case  the computer-to-eye delay is about 8 ms, with no frame drops or frame doubles.
+The visual stimulation is typically controlled via [Neurobs Presentation](Presentation), in which case  the computer-to-eye delay is about 8 ms, with no frame drops or frame doubles.
 
 * Further technical specifications for the projector are found [here](https://natmeg.se/onewebmedia/602-0740-05%20FL35%20series%20single%20pageEN%20-%20web.pdf).

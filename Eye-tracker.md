@@ -9,7 +9,7 @@ For details on how to set-up Eye-tracker consult the [User manual](https://natme
 You will also need some lines of code in your Presentation scripts to initiate the eye-tracker, start calibration procedure and start recording.
 
 ## Before measurement
-1. Put screen in correct position (see [Screen and projector](#screen-and-projector))
+1. Put screen in correct position (see [Screen and projector](Screen-and-projector))
 2. Start eye-tracker software by pressing the letter  *t*  on the keyboard, then press enter
 
 > ! If you do not see a terminal on the eye-tracking PC when you turn on the screen

@@ -1,6 +1,6 @@
 # Electrodes (standard setup)
 
-**This is the first part of the preparation which is followed by the [Digitization](#digitization-hpi)**
+**This is the first part of the preparation which is followed by the [Digitization](Digitization-hpi)**
 
 The standard setup of electrodes includes:
 - 2 horizontal EOG
@@ -33,4 +33,4 @@ The standard setup of electrodes includes:
    2. Click the middle white button to turn SIGGI on and select *Impedance Meter*. Press white button again.
    3. Read impedance for each channel, by moving the connector to the different electrodes. **Impedance levels should not be higher than 20 ${k\Omega}$**, but the less the better. If impedance is too high, try to press on the electrode. If the signal is still not good, remove the electrode, clean the skin and attach a new.
 
-When finished with the electrodes move on to the [digitization](#Digitization-hpi).
+When finished with the electrodes move on to the [Digitization](Digitization-hpi).

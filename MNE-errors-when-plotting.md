@@ -2,4 +2,4 @@
 
 **Cause:** might be some incompatibility between 3D render function and video drive (or lack thereof on Compute). Possible also inconsistencies in Python dependencies.
 
-**Solution:** run this snippet of code in the terminal before starting Spyder: export MESA_GL_VERSION_OVERRIDE=3.3. Also, make sure that you install MNE according to the [install instructions.](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-MNE-Python-on-Compute).
+**Solution:** run this snippet of code in the terminal before starting Spyder: export MESA_GL_VERSION_OVERRIDE=3.3. Also, make sure that you install MNE according to the [install instructions.](Set-up-MNE-Python-on-Compute).

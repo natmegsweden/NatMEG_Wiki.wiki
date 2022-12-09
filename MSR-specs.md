@@ -5,6 +5,6 @@ All MEG/EEG recordings are done within a two-layer MSR, model Ak3B from Vacuumsc
 * Further technical specifications for the MSR are found [here](https://natmeg.se/onewebmedia/Manual%20Ak3b%2010-2008%20en.pdf).
 * For an overview of  the MSR shielding factor across frequencies, see [here](https://natmeg.se/onewebmedia/MSR%20test%20report%20Karolinska%20short.pdf).
 
-Since October 2022 the MSR is equipped with [Acoustic panels](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Acoustic-panels-specs).
+Since October 2022 the MSR is equipped with [Acoustic panels](Acoustic-panels-specs).
 
 Luminance (date of measure): TBA

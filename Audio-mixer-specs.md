@@ -1,6 +1,6 @@
 ## Audio mixer (Mackie Big Knob Studio+)
 
-The Audio mixer receives input from the [Stimulus PC](), [AudioFile](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Audiofile-specs) and the [Motu interface](). It outputs to the [MSR speakers](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Speakers-specs) and the control room speakers. The built-in microphone is used for communication with a person inside the MSR either via the MSR speakers or via the ear-tubes.
+The Audio mixer receives input from the [Stimulus PC](), [AudioFile](audiofile-specs) and the [Motu interface](). It outputs to the [MSR speakers](speakers-specs) and the control room speakers. The built-in microphone is used for communication with a person inside the MSR either via the MSR speakers or via the ear-tubes.
 
 ![Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/audio_mixer.png)
 

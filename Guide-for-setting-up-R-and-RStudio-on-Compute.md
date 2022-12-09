@@ -4,7 +4,7 @@ Neither R nor RStudio is pre-installed on Compute. You have to install it yourse
 
 However, it appears that R/Rstudio only has little support from the developers, so this does not appear to give the latest version of R.
 
-For an up to date list of known issues with R/Rstudio on Compute see [here](https://github.com/natmegsweden/NatMEG_Wiki/wiki/R-trouble-shooting).
+For an up to date list of known issues with R/Rstudio on Compute see [here](R-trouble-shooting).
 
 ## Install RStudio through Anaconda
 
