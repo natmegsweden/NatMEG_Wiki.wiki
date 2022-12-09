@@ -23,7 +23,7 @@ Use acquisition to handle the recording
 
 1. Press  **GO!**  to start recording buffer
 
-> ! Don't forget to [check channels](#check-channels)
+> ! Don't forget to [check channels](Check-channels.md)
 
 2. Check  **cHPI**  to record continuous head position
 3. Check  **Record raw**  to record raw file(s)
