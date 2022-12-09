@@ -3,7 +3,7 @@
 After [tuning](#tuning) and before each measurement you should check the channels.
 
 ## Before measurement
-1. Click  *GO!*  in the [Acquisition](#acquisition) control window
+1. Click  *GO!*  in the [Acquisition](wiki/Acquisition) control window
 2. Browse through channels to see if everything looks alright
 3. If everything looks good you are ready to start recording, if not see [below](#fixing-bad-channels-before-recording)
 
