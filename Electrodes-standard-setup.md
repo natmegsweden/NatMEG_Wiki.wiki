@@ -17,7 +17,7 @@ The standard setup of electrodes includes:
 ## Step-by-step guide
 
 1. Place the participant in the wooden chair
-2. Use abrehisive gel to scrub where Electrodes will be placed. Usually a pie-sized portion on a cotton pad is enough for all electrodes, and 3-5 circular wipes will do.
+2. Use abrasive gel to scrub where Electrodes will be placed. Usually a pie-sized portion on a cotton pad is enough for all electrodes, and 3-5 circular wipes will do.
     >! Be careful and check with the participant so it does not hurt
 3. Wipe with alcohol swaps to remove gel. Also wipe positions of the HPI coils.
     >! Warn participant that if might sting a bit
