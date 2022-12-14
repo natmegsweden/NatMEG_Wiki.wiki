@@ -11,7 +11,7 @@ The standard setup of electrodes includes:
 
 
 ## Material
-![Electrode placement map](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/electrods-prep-matrial.jpg)
+![Electrode placement map](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/electrods-prep-matrial.png)
 
 
 ## Step-by-step guide
