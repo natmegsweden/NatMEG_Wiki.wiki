@@ -13,7 +13,7 @@ The first step is to make sure you have Anaconda installed: https://docs.anacond
 Make a new environment for RStudio. This will create an environment called `r_env`:
 
 ````bash
-conda create --name r_env
+mamba create --name r_env
 ````
 Activate the environment: 
 
@@ -24,7 +24,7 @@ source activate r_env
 Install RStudio from Conda Forge (https://anaconda.org/conda-forge/rstudio-desktop). This will install Rstudio and all dependencies (like R itself):
 
 ````bash
-conda install -c conda-forge rstudio-desktop 
+mamba install -c conda-forge rstudio-desktop 
 ````
 When it is done with the installation you simple write `rstudio` in the terminal and you are ready to do some fun statistics :)
 
@@ -34,14 +34,14 @@ I get several error messages in the terminal when I start Rstudio. Those I ignor
 When starting RStudio it informs you that it is an outdated version and you should get the latest version from the website. Just click ignore. To update R your need to do it through Anaconda:
 
 ````bash
-conda update r-base
+mamba update r-base
 ````
 
 ## Install packages
 Most packages can be installed as usual though R with `install.packages`. Some packages (like _lme4_) cannot be installed through RStudio as a default. To fix this, I needed to first install _CMake_. Cmake can be installed through Anaconda, like this:
 
 ````Bash
-conda install -c anaconda cmake 
+mamba install -c anaconda cmake 
 ````
 
 After this, it was possible to install lme4 through R as usual:
