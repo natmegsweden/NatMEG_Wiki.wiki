@@ -3,7 +3,6 @@
 ## Setting up data analysis
 * [Set up MNE-Python on Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-MNE-Python-on-Compute)
 * [Set up FieldTrip on Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-FieldTrip-on-Compute)
-* [Set up Anaconda and mamba](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-Anaconda-and-mamba)
 
 ## Tips, tricks and tutorials
 * [General tips for data analysis](https://github.com/natmegsweden/meeg_course/blob/master/tutorial_00_tips_for_writing_scripts.md)
