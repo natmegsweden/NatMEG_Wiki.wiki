@@ -20,5 +20,5 @@ For more information on installing MNE, see here: https://mne.tools/stable/insta
 
 **3 Reinstall Spyder**
 ````bash
-conda install spyder
+mamba install spyder
 ````
