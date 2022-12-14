@@ -2,6 +2,7 @@
 * [Connect to Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute).
 
 ## Setup and install toolboxes
+* [Guide for setting up Anaconda and mamba](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-Anaconda-and-mamba)
 * [Guide for setting up FieldTrip](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-FieldTrip-on-Compute).
 * [Guide for setting up Freesurfer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Guide-for-setting-up-Freesurfer-on-Compute).
 * [Guide for installing MNE](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Set-up-MNE-Python-on-Compute).
