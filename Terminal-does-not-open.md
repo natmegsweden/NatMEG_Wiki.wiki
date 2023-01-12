@@ -15,7 +15,7 @@ In your local putty (Win) or Terminal (MacOS, Linux) once connected to the serve
 
 5. Update XQuartz on your Mac
 
-6. Reset environment variable 'export LIBGL_ALWAYS_INDIRECT=1'
+6. Reset local environment variable 'export LIBGL_ALWAYS_INDIRECT=1'
 
 If any error messages contact NatMEG core team.
 
