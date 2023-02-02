@@ -1,6 +1,8 @@
 # Presentation
 
-For an extended manual on Presentation software, see [Neurobs help page](https://www.neurobs.com/presentation/docs/index_html), this page is only fo NatMEG specific configurations.
+For an extended manual on Presentation software, see [Neurobs help page](https://www.neurobs.com/presentation/docs/index_html), this page is only for NatMEG specific configurations.
+
+Some tips and tricks are available in [Presentation-script-tips](Presentation-script-tips)
 
 
 ## Setting up the response buttons
