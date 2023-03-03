@@ -13,4 +13,19 @@ Connect to the sever with hostname: `archive.natmeg.se`, port: `22`, your userna
 ## 2. Using command line
 Connect to the server with `sftp username@archive.natmeg.se` and enter your password when prompted. 
 
-You can view the files and folders in your current remote (i.e., on the server) directory with `ls`, view the current remote directory with `pwd`, and change it with `cd REMOTEPATH`. To do the same for your local directory (i.e., on your computer) use `lls`, `lpwd` and `lcd LOCALPATH`, respectively. You can download files with `get REMOTE [LOCALPATH]`. _REMOTE_ can be a file or folder. If you want to download an entire folder use `get -R REMOTE [LOCALPATH]`. If you do not specify _LOCALPATH_ the downloaded files will go to your current local directory. 
+You can view the files and folders in your current remote (i.e., on the server) directory with `ls`, view the current remote directory with `pwd`, and change it with `cd REMOTEPATH`. To do the same for your local directory (i.e., on your computer) use `lls`, `lpwd` and `lcd LOCALPATH`, respectively. You can download files with `get REMOTE [LOCALPATH]`. _REMOTE_ can be a file or folder. If you want to download an entire folder use `get -R REMOTE [LOCALPATH]`. If you do not specify _LOCALPATH_ the downloaded files will go to your current local directory.
+
+## Connecting issues
+
+You should not need to be connected to KI via VPN, but you are not able to connect via eduroam. Use another secure network.
+
+If you get the following error:
+`no matching host key type found. Their offer: ssh-rsa,ssh-dss`
+
+Add the following lines to your `.ssh/config`-file:
+
+```bash
+HostKeyAlgorithms ssh-rsa
+PubkeyAcceptedKeyTypes ssh-rsa
+```
+ 
