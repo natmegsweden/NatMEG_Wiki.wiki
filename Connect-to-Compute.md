@@ -26,7 +26,7 @@ Once you have this in place, you can connect to compute and create a VNC session
 
 Follow this procedure to set up the VNC connection to Compute:
 
-**Windows:** Open PuTTy. On the main tab enter “Host Name (or IP address)” as `compute.natmeg.se` or `130.229.40.51`. Use port `22` (typically the default), as shown below:
+**Windows:** Open PuTTy. On the main tab enter “Host Name (or IP address)” as `compute.natmeg.se`. Use port `22` (typically the default), as shown below:
 
 ![PuTTy](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect01.png)
 
