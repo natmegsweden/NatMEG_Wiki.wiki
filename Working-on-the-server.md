@@ -26,6 +26,9 @@ Please add if you frequently encounter a bug that is not on the list or if you k
 * Plots, especially source plots, takes a long time to plot. Solution: be patient!
 * [FieldTrip cannot read FIF files](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Undefined-function-'fiff_read_epochs')
 
+### MATLAB
+* [MATLAB Paths](https://github.com/natmegsweden/NatMEG_Wiki/wiki/MATLAB-paths)
+
 ### MNE-Python
 * [MNE coregistration keep crashing](https://github.com/natmegsweden/NatMEG_Wiki/wiki/MNE-coregistration-crash)
 * [MNE plotting errors](https://github.com/natmegsweden/NatMEG_Wiki/wiki/MNE-errors-when-plotting)
