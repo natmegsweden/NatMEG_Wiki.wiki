@@ -21,6 +21,7 @@
 ## Working on the server
 * [Connect to Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute)
 * [Connect to Archive](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Archive)
+* [Connect to Storage](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Storage)
 * [Guide for setting up Freesurfer on Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Guide-for-setting-up-Freesurfer-on-Compute)
 * [known issues and more ...](https://github.com/natmegsweden/NatMEG_Wiki/wiki/working-on-the-server)
 
