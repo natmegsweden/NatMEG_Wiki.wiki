@@ -26,6 +26,8 @@ This is a list of common errors and bugs that have been encountered on Compute a
 
 Please add if you frequently encounter a bug that is not on the list or if you know the solution to an issue not yet solved.
 
+*[SFTP or samba not working](https://github.com/natmegsweden/NatMEG_Wiki/wiki/SFTP-(or-samba)-not-working)
+
 ## Know errors with common data analysis software and tools on Compute. 
 
 ### FieldTrip
