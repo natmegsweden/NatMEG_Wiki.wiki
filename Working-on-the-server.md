@@ -20,6 +20,12 @@ Please add if you frequently encounter a bug that is not on the list or if you k
 * [Terminal does not open](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Terminal-does-not-open)
 * [Alt-key does not work from vncserver window](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Alt-key-does-not-work-from-vncserver-window)
 
+## Known issues on Storage02
+
+This is a list of common errors and bugs that have been encountered on Compute and the solution to fix or circumvent it.
+
+Please add if you frequently encounter a bug that is not on the list or if you know the solution to an issue not yet solved.
+
 ## Know errors with common data analysis software and tools on Compute. 
 
 ### FieldTrip
