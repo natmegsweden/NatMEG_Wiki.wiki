@@ -37,7 +37,7 @@ Click open. A terminal will pop up. Enter your username and password. You are no
 ## Create a new VNC session
 When connected to “compute”, you must create a new VNC session (not to confuse with VPN). You do this in the terminal:
 
-1. Type: `vncserver` to open a new VNC server. If you want the remote session window to be of a certain size, add a geometry flag, e.g. `vncserver –geometry 2560x1340. Choose a geometry, i.e. screen resolution, that works with your own monitor.
+1. Type: `vncserver` to open a new VNC server. If you want the remote session window to be of a certain size, add a geometry flag, e.g. `vncserver –geometry 2560x1340`. Choose a geometry, i.e. screen resolution, that works with your own monitor.
 2. Note the session number you get in return and use this to connect to your VNC session later.
 
 ![VNC](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect02.png)
