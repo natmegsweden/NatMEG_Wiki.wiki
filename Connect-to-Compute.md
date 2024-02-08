@@ -46,6 +46,8 @@ When connected to “compute”, you must create a new VNC session (not to confu
 
 The first time you create a VNC server you should be asked to create a password for the VNC sessions. Note that this password is only for the VNC and is different from the password you need to gain access to Compute. If you are not explicitly asked to create a password, type `vncpasswd` in the terminal to add/edit your VNC password. Please create a [secure password](https://vpnoverview.com/internet-safety/secure-browsing/secure-passwords/). You will use the password every time you open the VNC window.
 
+**Mac:** Exit the ssh session with `exit`.
+
 ### Configure connection for future connection.
 **Windows:** Open a new PuTTY. Go to the tab  Connection -> SSH -> Tunnels. Add “Source port” as `59XX` where XX is the number of your VNC server, e.g. 5902. Add “Destination” as `localhost:59XX` where XX is the number of your VNC server (see picture below). Click “Add”.
 
