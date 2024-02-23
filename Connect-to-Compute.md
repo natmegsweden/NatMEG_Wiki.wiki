@@ -4,7 +4,7 @@ Connecting to Compute has three steps:
 
 1. Connect to KI's network (if working by remote)
 2. Connect to compute with username and password.
-3. Open VNC window
+3. Open VNC viewer (TurboVNC is recommended)
 
 The first time you connect you need to start a VNC server and configure your settings. The guide below explains the steps in detail.
 
