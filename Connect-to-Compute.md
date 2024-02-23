@@ -1,7 +1,7 @@
 This is a guide on how to connect to NatMEG's Compute server for data analysis. To connect, you need a username and password for the server.
 
 ## General principles
-- We share the CPU and RAM so be careful when multiple heavy processes.
+- We share the CPU and RAM so be aware of others when running multiple heavy processes.
 - Avoid machine learning (ML). Since much ML processing works better with GPU this is not suitable for the server with very limited GPU.
 - Avoid web browsing. As the server is not built for graphics, using Firefox consumes a lot of resources.
 
