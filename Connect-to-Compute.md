@@ -4,7 +4,8 @@ Connecting to Compute has three steps:
 
 1. Connect to KI's network (if working by remote)
 2. Connect to compute with username and password.
-3. Open VNC viewer (TurboVNC is recommended)
+3. Open VNC viewer ([TurboVNC](https://www.turbovnc.org) is recommended)
+4. Optionally, you can connect via [remote-ssh using Visual Studio Code](https://code.visualstudio.com/docs/remote/ssh) (note that you will not be able to view interactive plots)
 
 The first time you connect you need to start a VNC server and configure your settings. The guide below explains the steps in detail.
 
@@ -59,34 +60,31 @@ Go to the tab Connection -> SSH -> X11. Make sure “Enable X11 forwarding” is
 
 Before proceeding, go back to the first tab and save the settings.
 
-Next, open the VNC client. If you set X11 forwarding, as described above, connect to “Remote Host” `localhost:0`. If not, connect using your username + the IP address to compute (130.229.40.51) + an index (59) + your VNC session number. If you get a one-digit VNC session, e.g. 4, your id is 04 (so you get `:5904`).
 
-![VNC](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect05.png)
-
-You now have a remote window connected to compute.
 
 **Mac:** Open a new terminal and reconnect to Compute with SSH with the following command: `ssh username@compute.natmeg.se -L 59XX:localhost:59XX` where you replace `username` with your personal username and `XX` is your VNC session number. If you get a one-digit VNC id back, e.g. 4, your id is 04 (so you get `:5904`).
-
-Then go to the Mac menu "Go" and click "Connect to Server...". Enter the address as `vnc://localhost:59XX` where `XX` is your VNC session number.
-
-> Or use VNC Viewer and connect to localhost:XX
-
-You should now have a remote window connected to compute.
 
 > If you experience a black screen with an error when you connect, see [here](https://github.com/natmegsweden/NatMEG_Wiki/wiki/VNC-black-screen-error).
 
 ## Connect to compute with VNC
-Once the setup is complete, you connect to the servers like this:
+Once the setup is complete, you connect to the servers using a VNC client.
+
+We recommend [TurboVNC](https://github.com/TurboVNC/turbovnc/releases) as it is free, open source and you are able to adjust screen resolution and copy-paste between the VNC window and your local computer.
+
+![VNC](https://github.com/natmegsweden/NatMEG_Wiki/blob/main/wiki_images/remote_connect06.png)
 
 **Windows:**
 
 1. Open PuTTy. If you saved the settings (as instructed above), click “Open”. Then enter your username and password. 
-2. When connected to the server, open your VNC viewer. Then enter your username and password.
+2. When connected to the server, open your VNC client. Then enter your username and password.
+> If you set X11 forwarding, as described above, connect to “Remote Host” `localhost:0`. If not, connect using your username + the IP address to compute (130.229.40.51) + an index (59) + your VNC session number. If you get a one-digit VNC session, e.g. 4, your id is 04 (so you get `:5904`).
 
 **Mac:**
 
 1. Open a terminal and connect with SSH to Compute with the following command: `ssh username@compute.natmeg.se -L 59XX:localhost:59XX` where you replace `username` with your personal username and `XX` is your VNC session number
-2. In the Mac menu "Go" and click "Connect to Server...". Enter the address as `vnc://localhost:59XX` where `XX` is your VNC session number.
+2. When connected to the server, open your VNC client. Then enter your username and password.
+
+> Or if you don't want to use external software, in the Mac menu "Go" and click "Connect to Server...". Enter the address as `vnc://localhost:59XX` where `XX` is your VNC session number.
 
 ## Close VNC server
 You can leave your VNC session running between uses and reuse the same session number. However, if you know that you will not use Compute resources in a while (e.g. over a vacation or similar), we appreciate if you close your open VNC servers. 
