@@ -46,8 +46,9 @@ Close head position tool
 ### HPI errors
 
 ![HPI results](https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/hpi-results_small.jpg)
+_(HPI results window showing successful HPI fit)_
 
-<u>Problem</u>: Errors with HPI. It gives an error message or Suggestion is redo HPI.
+<u>Problem</u>: Errors with HPI. It gives an error message or Suggestion in HPI results window (screenshot) is "redo HPI" as opposed to "Accept" (like in the screenshot).
 
 <u>Solution</u>:
 1. Make sure the correct preparation is loaded with the digitized HPI coil locations.
