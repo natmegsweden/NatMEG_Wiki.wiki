@@ -4,7 +4,7 @@ For an extended manual on Presentation software, see [Neurobs help page](https:/
 
 Some tips and tricks are available in [Presentation-script-tips](Presentation-script-tips)
 
-Example code will be added here shortly: [Presentation examples](Presentation-examples)
+Example code will be added here shortly: [Presentation example](Presentation-code-example-Auditory-oddball-paradigm)
 
 ## Setting up the response buttons
 
