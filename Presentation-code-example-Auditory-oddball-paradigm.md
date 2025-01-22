@@ -55,6 +55,11 @@ Let's analyse this experiment: This is an auditory oddball experiment were basic
 
 For this experiment we have a .txt file with 3 colums and 60 rows (which is the total number of trials we run per block in a single experiment). In the first colum we define the trial number (1 to 60), in the second colum the number of normal balls before the lower or higher oddball is reproduced and in the third colum a number that can be either "low" (lower tone) or "high" (higher tone). This experiment has 2 blocks, one where the go oddball is high (so the participant needs to press the button when they hear the higher tones) and the no-go oddball is low, and then in the second block is the other way around. 
 
+An example row of this .txt file is the following:
+1	3	high
+
+This is trial 1, with 3 normal balls and 1 high oddball. 
+
 Since the participant may not fully understand the task from our explanation, we also have a practice block (no recording needed for that).
 
 Thus, in this case we need to define the following variables: 
@@ -146,7 +151,7 @@ GoOddBallFrequency.shuffle();  # randomize order of High and Low as the go-oddba
 ```
 
 
-## Section 3: Practice section for the participant
+### Section 3: Practice section for the participant
 
 In every practice exercise or experiment we have 2 loops:
 
@@ -182,29 +187,37 @@ if PracticeYes == "y" then
 
 			# INSTRUCTIONS: define and show which is the GO odball of this block
 			if language == "sv" then
-				ShowInstructions("En kort övning innan experimentet startar \n\n", "Tryck på knappen när du hör den \n\n ", GoOddBallFrequency[PracticeBlockCounts][2] + " tonen");
+				ShowInstructions("En kort övning innan experimentet startar \n\n",
+                "Tryck på knappen när du hör den \n\n ", 
+                GoOddBallFrequency[PracticeBlockCounts][2] + " tonen");
 			else
-				ShowInstructions("A short exercise before the experiment starts \n\n", "Press the button when you hear the \n\n ", GoOddBallFrequency[PracticeBlockCounts][2] + " tone");
+				ShowInstructions("A short exercise before the experiment starts \n\n", 
+                "Press the button when you hear the \n\n ", 
+                GoOddBallFrequency[PracticeBlockCounts][2] + " tone");
 			end;
 			
-			PracticeRunTrials.shuffle(); #shuffle the order and train lenght of the oddballs before starting the trial
-			PracticeRunTrials2.shuffle();
+			PracticeRunTrials.shuffle(); #shuffle the order 
 	
 			p_Fixation.present();# present fixation cross
 	
-			loop int MyCount=1; until MyCount > trialBlockLen begin #loop per each trial, 60 in total. MyCount controls the trial number
+			loop int MyCount=1; until MyCount > trialBlockLen begin #loop per each trial, 60 in total. 
+            #MyCount controls the trial number
 				
 				WhichOddball = PracticeRunTrials2[MyCount][1]; # take the current oddball
-				int TotalNormalBeeps = PracticeRunTrials[MyCount][2]; #take the total number of normal beeps before the oddball
-	
-				if WhichOddball == GoOddBallFrequency[PracticeBlockCounts][1] then #if the oddball of this trial is of the same type as the go oddball of the block, then it is a go oddball
+				int TotalNormalBeeps = PracticeRunTrials[MyCount][2]; #total number of normal beeps before oddball
+
+            #if the oddball of this trial is of the same type as the go oddball of the block, 
+            #then it is a go oddball
+				if WhichOddball == GoOddBallFrequency[PracticeBlockCounts][1] then
 					ball_textTRIAL = "go";
 				else # else, it is a no-go odball
 					ball_textTRIAL = "no-go";
 				end;
 				
 				# show progress in our screen
-				ShowAltText("Block: " + string(PracticeBlockCounts) + "  the go-oddball is " + GoOddBallFrequency[PracticeBlockCounts][1], "n of OddBalls: " + string(MyCount) + "/" + string(trialBlockLen), "Odball type: " + ball_textTRIAL);
+				ShowAltText("Block: " + string(PracticeBlockCounts) + "  the go-oddball is " + 
+                GoOddBallFrequency[PracticeBlockCounts][1], "n of OddBalls: " + string(MyCount) + "/" + 
+                string(trialBlockLen), "Odball type: " + ball_textTRIAL);
 
 				# Present normal beeps
 				loop int normalBeeps=1; until normalBeeps > (TotalNormalBeeps) begin
@@ -216,7 +229,7 @@ if PracticeYes == "y" then
 					normalBeeps = normalBeeps + 1
 				end;
 				
-				#get the sound that needs to be played for the odball taking into account if it is a low or high oddball
+				#sound that needs to be played for the odball knowing if it is a low or high oddball
 				if WhichOddball == "low" then  #low oddball
 					soundNum = LowOddballBeepSoundNum;
 				else	#high odball
@@ -240,7 +253,7 @@ end;
 
 
 
-## Section 4: experiments
+### Section 4: experiments
 
 This code follows exactly the same structure, however this time there are more trials per block and each time we play a sound, we also send a trigger to the MEGport and the OPMport so that when we analyse our data we can know when each sound was played. 
 
@@ -281,7 +294,8 @@ loop int block=1; until block > 2 begin;
 		end;
 		
 		#show progress in our screen
-		ShowAltText("Block: " + string(block) + "  the go-oddball is " + GoOddBallFrequency[block][1], "n of OddBalls: " + string(MyCount) + "/" + string(blockLen), "Odball type: " + ball_text);
+		ShowAltText("Block: " + string(block) + "  the go-oddball is " + GoOddBallFrequency[block][1], "n of OddBalls: " + string(MyCount) +
+"/" + string(blockLen), "Odball type: " + ball_text);
 
 		# Present normal beepp
 		loop int normalBeeps=1; until normalBeeps > (TotalNormalBeeps) begin
