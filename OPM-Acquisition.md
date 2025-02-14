@@ -1,8 +1,8 @@
 # OPM MANUAL
 
+<div align="justify">
 
 ## Introduction
-
 This document explains the main steps you need to follow to run the Hedscan software.
 
 Some utility scripts that will be mentioned in this document can be find the path "Home/opm-utility-scripts". 
@@ -165,3 +165,4 @@ The fourth one, can be used to change the scaling of the visualization of the da
 After all the recordings related to a participant, you can optionally run the post HPI. To do so, the same steps explained in the HPI pre section, need to be followed for the HPI post. 
 
 Moreover, the add-hpi script (or add-hpi-multi if there are multiple recordings) can be run in order to add the device-to-head transformation that is needed for MNE python to the fif-file.
+</div>
