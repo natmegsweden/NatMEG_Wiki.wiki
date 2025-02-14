@@ -1,6 +1,7 @@
 Welcome to the NatMEG wiki, here you can find documentation for issues related to the NatMEG lab, including lab guides, the data analysis infrastructure (the Compute server), and tips for data analysis.
 
 ## Working in the lab
+* [OPM Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/OPM-Acquisition)
 * [Acquisition](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Acquisition)
 * [Audio mixer](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Audio-mixer)
 * [BeyondCompare](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Beyond-compare)
