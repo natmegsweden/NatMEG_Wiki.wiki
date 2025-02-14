@@ -23,8 +23,8 @@ To turn on the system, you need to go behind the MEG room and find the Hedscan s
 
 In the figure the buttons that need to be turned on can be seen. However, it is important to follow the correct order.
 
+![Tux, the Linux mascot](natmegsweden/NatMEG_Wiki/images_OPM_manual/Imagen de WhatsApp 2025-01-16 a las 14.32.00_7b726733.jpg)
 
-![Imagen de WhatsApp 2025-01-16 a las 14.32.00_7b726733.jpg](images_OPM_manual)
 
 First, you needs to turn on the power button on the bottom left corner. Then, turn on the individual rack buttons (the ones on the right) one by one from top to bottom with a 3 seconds pause in between approximately. 
 
