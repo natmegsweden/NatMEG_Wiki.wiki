@@ -23,12 +23,8 @@ To turn on the system, you need to go behind the MEG room and find the Hedscan s
 
 In the figure the buttons that need to be turned on can be seen. However, it is important to follow the correct order.
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.25\linewidth]{Images/Imagen de WhatsApp 2025-01-16 a las 14.32.00_7b726733.jpg}
-    \caption{Hedscan system}
-    \label{fig:Hedscansystem}
-\end{figure}
+
+![Imagen de WhatsApp 2025-01-16 a las 14.32.00_7b726733.jpg](images_OPM_manual)
 
 First, you needs to turn on the power button on the bottom left corner. Then, turn on the individual rack buttons (the ones on the right) one by one from top to bottom with a 3 seconds pause in between approximately. 
 
@@ -76,25 +72,21 @@ The "digital in" receives triggers from the stimulation computer and can be enab
 
 Regarding the buttons, there are 8 buttons in you interface that are very important and useful and can be subdivided into 3 groups:
 
-\begin{itemize}
-    \item The three buttons in the top left, which are the sequence for starting the system up (see number 1 in Figure \ref{fig:fig1}):
-    \begin{itemize}
-        \item "Restart sensors": button that restarts the sensors wired to those channels that are selected
-        \item "Initialize system": button that initializes the sensors wired to those channels that are selected
-        \item "Localize sensors": button that localizes the sensors wired to those channels that are selected.
-    \end{itemize}
-    \item The two buttons in the middle, which are for selecting channels and turning them off  (see number 2 in Figure \ref{fig:fig1}):
-    \begin{itemize}
-        \item "sensor select": button used to select the channels based on the state or selecting all of them. The "select all" option selects all the channels and the "deselect all" deselects all the selected ones. Then, there are different options for selecting the channels based on the state, for example "select orange" for selecting those channels that have an OPM sensor connected but not ready, the "select green" for selecting the channel with restarted sensors (sensor ready but not initialized), the "select blue" for selecting the initialized ones and the "select red" for selecting the error ones.
-        \item "sensors off": button to turn off the sensors that are selected
-    \end{itemize}
-    \item The three top right buttons, which are to open other windows  (see number 3 in Figure \ref{fig:fig1}):
-    \begin{itemize}
-        \item "Data Vis": button to open the data visualization screen where the data of all the enabled channels is shown
-        \item "Recorder" button to open the recorder screen to start a recording
-        \item "settings" button to change the settings of the software.
-    \end{itemize}
-\end{itemize}
+
+1. The three buttons in the top left, which are the sequence for starting the system up (see number 1 in Figure \ref{fig:fig1}):
+- "Restart sensors": button that restarts the sensors wired to those channels that are selected
+- "Initialize system": button that initializes the sensors wired to those channels that are selected
+- "Localize sensors": button that localizes the sensors wired to those channels that are selected.
+
+2. The two buttons in the middle, which are for selecting channels and turning them off  (see number 2 in Figure \ref{fig:fig1}):
+- "sensor select": button used to select the channels based on the state or selecting all of them. The "select all" option selects all the channels and the "deselect all" deselects all the selected ones. Then, there are different options for selecting the channels based on the state, for example "select orange" for selecting those channels that have an OPM sensor connected but not ready, the "select green" for selecting the channel with restarted sensors (sensor ready but not initialized), the "select blue" for selecting the initialized ones and the "select red" for selecting the error ones.
+- "sensors off": button to turn off the sensors that are selected
+
+3. The three top right buttons, which are to open other windows  (see number 3 in Figure \ref{fig:fig1}):
+- "Data Vis": button to open the data visualization screen where the data of all the enabled channels is shown
+- "Recorder" button to open the recorder screen to start a recording
+- "settings" button to change the settings of the software.
+
 
 \begin{figure}[H]
     \centering
