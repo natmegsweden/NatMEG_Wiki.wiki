@@ -1,12 +1,5 @@
 # OPM MANUAL
 
-## Introduction
-
-This document explains the main steps you need to follow to run the Hedscan software.
-
-Some utility scripts that will be mentioned in this document can be find the path "Home/opm-utility-scripts". 
-
-If one wants to do an OPM recording in parallel with some recordi# OPM MANUAL
 
 ## Introduction
 
@@ -23,42 +16,21 @@ To turn on the system, you need to go behind the MEG room and find the Hedscan s
 
 In the figure the buttons that need to be turned on can be seen. However, it is important to follow the correct order.
 
-![Tux, the Linux mascot](natmegsweden/NatMEG_Wiki/images_OPM_manual/Imagen de WhatsApp 2025-01-16 a las 14.32.00_7b726733.jpg)
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/46e9b2da-d079-44c7-8106-e502b24a9e83" width="200">
+  <p><em>Figure 1: Hedscan system</em></p>
+</div>
 
 
 First, you needs to turn on the power button on the bottom left corner. Then, turn on the individual rack buttons (the ones on the right) one by one from top to bottom with a 3 seconds pause in between approximately. 
 
 After that, you need to go back to the Hedscan host computer and open the Hedscan software (which you can find in the desktop). Once the software is open, it will detect that there is a HEDscan system that is on. If not, one may need to wait a few moments. Click on it and click to connect (see following figure). 
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.4\linewidth]{Images/Screenshot_2025-01-30_11-11-34.png}
-    \caption{Screenshot of Hedscan UI when connecting with a Hedscan system}ng with the MEG scan, it is important that when defining the preparation, the "internal active shielding" is off. To check so, click to "change" in Acquisition and check that the bottom checkbox called "internal active shielding" is off. 
 
-
-## Switching on the system
-
-To turn on the system, you need to go behind the MEG room and find the Hedscan system.
-
-In the figure the buttons that need to be turned on can be seen. However, it is important to follow the correct order.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.25\linewidth]{Images/Imagen de WhatsApp 2025-01-16 a las 14.32.00_7b726733.jpg}
-    \caption{Hedscan system}
-    \label{fig:Hedscansystem}
-\end{figure}
-
-First, you needs to turn on the power button on the bottom left corner. Then, turn on the individual rack buttons (the ones on the right) one by one from top to bottom with a 3 seconds pause in between approximately. 
-
-After that, you need to go back to the Hedscan host computer and open the Hedscan software (which you can find in the desktop). Once the software is open, it will detect that there is a HEDscan system that is on. If not, one may need to wait a few moments. Click on it and click to connect (see following figure). 
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.4\linewidth]{Images/Screenshot_2025-01-30_11-11-34.png}
-    \caption{Screenshot of Hedscan UI when connecting with a Hedscan system}
-    \label{fig:enter-label}
-\end{figure}
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/d700134b-bb87-4bfc-829a-e41015a93971" width="500">
+  <p><em>Figure 2: Screenshot of Hedscan UI when connecting with a Hedscan system</em></p>
+</div>
 
 ## Starting up the sensors
 
@@ -73,31 +45,28 @@ The "digital in" receives triggers from the stimulation computer and can be enab
 Regarding the buttons, there are 8 buttons in you interface that are very important and useful and can be subdivided into 3 groups:
 
 
-1. The three buttons in the top left, which are the sequence for starting the system up (see number 1 in Figure \ref{fig:fig1}):
-- "Restart sensors": button that restarts the sensors wired to those channels that are selected
-- "Initialize system": button that initializes the sensors wired to those channels that are selected
-- "Localize sensors": button that localizes the sensors wired to those channels that are selected.
+1. The three buttons in the top left, which are the sequence for starting the system up (see number 1 in Figure 3):
+   - "Restart sensors": button that restarts the sensors wired to those channels that are selected
+   - "Initialize system": button that initializes the sensors wired to those channels that are selected
+   - "Localize sensors": button that localizes the sensors wired to those channels that are selected.
 
-2. The two buttons in the middle, which are for selecting channels and turning them off  (see number 2 in Figure \ref{fig:fig1}):
-- "sensor select": button used to select the channels based on the state or selecting all of them. The "select all" option selects all the channels and the "deselect all" deselects all the selected ones. Then, there are different options for selecting the channels based on the state, for example "select orange" for selecting those channels that have an OPM sensor connected but not ready, the "select green" for selecting the channel with restarted sensors (sensor ready but not initialized), the "select blue" for selecting the initialized ones and the "select red" for selecting the error ones.
-- "sensors off": button to turn off the sensors that are selected
+2. The two buttons in the middle, which are for selecting channels and turning them off  (see number 2 in Figure 3):
+   - "sensor select": button used to select the channels based on the state or selecting all of them. The "select all" option selects all the channels and the "deselect all" deselects all the selected ones. Then, there are different options for selecting the channels based on the state, for example "select orange" for selecting those channels that have an OPM sensor connected but not ready, the "select green" for selecting the channel with restarted sensors (sensor ready but not initialized), the "select blue" for selecting the initialized ones and the "select red" for selecting the error ones.
+   - "sensors off": button to turn off the sensors that are selected
 
-3. The three top right buttons, which are to open other windows  (see number 3 in Figure \ref{fig:fig1}):
-- "Data Vis": button to open the data visualization screen where the data of all the enabled channels is shown
-- "Recorder" button to open the recorder screen to start a recording
-- "settings" button to change the settings of the software.
+3. The three top right buttons, which are to open other windows  (see number 3 in Figure 3):
+   - "Data Vis": button to open the data visualization screen where the data of all the enabled channels is shown
+   - "Recorder" button to open the recorder screen to start a recording
+   - "settings" button to change the settings of the software.
 
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\linewidth]{Images/Screenshot_2025-01-20_10-13-09.png}
-    \caption{Screenshot of the UI when you first opens the software}
-    \label{fig:fig1}
-\end{figure}
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/583fc70d-0c19-4db7-89b4-63b749d60ae9" width="500">
+  <p><em>Figure 3: Screenshot of the UI when you first opens the software</em></p>
+</div>
 
 Make sure to enable the HPI coils and the "digital in".
 
-Also, in the bottom left corner (see number 4 in Figure \ref{fig:fig1}) you can find the button to open the command window. 
+Also, in the bottom left corner (see number 4 in Figure 3) you can find the button to open the command window. 
 
 ### Restarting sensors
 When you first open the software, all the channels will be in orange color, which means that an OPM sensor is connected to that channel but not ready. If a channel is gray it means there is no sensor connected to the channel. You now need to go to "sensor select" to select all the channels and restart the sensors wired to those channels by clicking on "restart sensors". The channels will start blinking until they stop and change to green (may taKe a few minutes). If a channel turns red, it means that there was an error. You can go to sensor select and select all the red channels, or just directly click on the red channel you want to restart and click to restart. If the channel persistently turns red, it may be preferable to turn it off. To do so, select the red channels and press "Sensors off". 
@@ -109,12 +78,11 @@ It is important to mention that this process needs to be done with the MSR door 
 
 Again, the channels will start blinking until they stop and turn blue. If some channel still remains green, you can select it and initialize it again.  If the problem persists, you may turn off the channel in question so it will not interfere with its neighbors.
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\linewidth]{Images/Screenshot_2025-01-20_10-21-39.png}
-    \caption{Screenshot of the UI when the sensors are green and some of them red.}
-    \label{fig:enter-label}
-\end{figure}
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/85b411f8-18c5-4e21-8594-6fd5bb24e122" width="500">
+  <p><em>Figure 4: Screenshot of the UI when the sensors are green and some of them red.</em></p>
+</div>
+
 
 ### Localizing the sensors
 Once all the channels are blue you can select them and localize the sensors wired in those channels by clicking on "localize sensors". This will determine which sensor is in which helmet slot (physical location) as well as at which depth and orientation. Again, the channels will start blinking until they stop. You can check if all the sensors were localized if in the "localize sensors" button it appears (128/128) which means that the 128 sensors were localized. This number can vary depending on which sensors are initialized. 
@@ -124,18 +92,16 @@ Once the sensors are localized, in the ~/.local/share/HEDscan/helmetscan/ path a
 
 ## Empty room recording
 
-Once the sensors are localized you can click on "recorder". On "Folder"  (see number 1 in Figure \ref{fig:fig2}) you can see the main directory where it will be saved. Normally, this directory does not need to be changed. Inside that directory, there should be the project folder and the name of that folder should be written on "Project name"  (see number 2 in Figure \ref{fig:fig2}). If there is an existing project folder you should be careful to spell it correctly or a new folder will be created. Then the "operator" (which is optional) and the "Subject ID" (see numbers 3 and 4 in Figure \ref{fig:fig2}). Also, you need to write the "File" which normally corresponds to the name of the paradigm, for example, "EmptyRoom" (see number 5 in Figure \ref{fig:fig2}). 
+Once the sensors are localized you can click on "recorder". On "Folder"  (see number 1 in Figure 5) you can see the main directory where it will be saved. Normally, this directory does not need to be changed. Inside that directory, there should be the project folder and the name of that folder should be written on "Project name"  (see number 2 in the following Figure). If there is an existing project folder you should be careful to spell it correctly or a new folder will be created. Then the "operator" (which is optional) and the "Subject ID" (see numbers 3 and 4 in the following Figure). Also, you need to write the "File" which normally corresponds to the name of the paradigm, for example, "EmptyRoom" (see number 5 in the Figure). 
 
 Once all of these names are provided, you can click on "Record". If you know the exact recording time, you can turn on the "timed recording" and write the number of seconds before clicking on recording. The recording will then automatically stop once the timer runs out. Otherwise, you can stop the recording manually as needed. When clicking stop the file with the recorded data will be saved automatically. 
 
 Probably, all the different recordings that you may want to record in a single session are related to the same project and participant. Thus, you can have the recording window open and just change the file name between recordings. 
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.6\linewidth]{Images/Screenshot_2025-01-20_11-41-49.png}
-    \caption{Screenshot of the recording window}
-    \label{fig:fig2}
-\end{figure}
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/37d8b41e-a9f8-4214-9141-e88029db6aa7" width="500">
+  <p><em>Figure 5: Screenshot of the recording window</em></p>
+</div>
 
 
 ## Participant going inside the room
@@ -157,7 +123,9 @@ After that, one can also run the check-hpi.py script to make sure that the recor
 
 ## Recording
 
-\textit{\textbf{\textcolor{red}{Make sure to check free disk space before starting a recording.}} The Hedscan software does not raise an error if it runs out of storage space. It will appear to continue recording but no more data is saved and the resulting file corrupted. As a rough rule of thumb assume you need around 2 GB for every 10 minutes of recording. If there is not enough space remove older recordings but make sure to back them up by copying to /data/temp/ on cerberos before deleting if unsure or if they are from another project.}
+**_<span style="color:red;">Make sure to check free disk space before starting a recording.</span>_**  
+*The Hedscan software does not raise an error if it runs out of storage space. It will appear to continue recording but no more data is saved and the resulting file is corrupted. As a rough rule of thumb, assume you need around 2 GB for every 10 minutes of recording. If there is not enough space, remove older recordings but make sure to back them up by copying to `/data/temp/` on cerberos before deleting if unsure or if they are from another project.*
+
 
 When all of the previous steps are done, you can actually start with the main recording and stop it whenever necessary. The data can be visualized in "Data Vis". 
 
@@ -166,39 +134,31 @@ When starting the recording check that triggers show up as expected. The trigger
 Unlike TRIUX system, Hedscan system saves longer recordings in a single file (it does not split them into 2 GB files). Since this can create problems for some storage filesystems, we recommend limiting file sizes by adding breaks in the paradigm every 10-15 minutes during which a recordings can be stopped and new ones started. If recording HEDSCAN and TRIUX simultaneously, we recommend starting/stopping both systems to make stitching the data together afterwards simpler.
 
 ## Data Visualization
-% missing more screenshots and scaling
-
 "Data Vis" can be used to display the data of those sensors that are correctly initialized and localized. Each row corresponds to the data of a sensor. When doing a recording of an experiment that sends triggers to the OPM recording system, you need to make sure that you see those triggers that you expect in the data as vertical lines. 
 
 On the top left part of the visualizer window you can find different icons. Some of the most relevant ones are mentioned below (see the image below).
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.5\linewidth]{Images/Screenshot_2025-01-30_11-32-23.png}
-    \caption{Data visualization buttons.}
-    \label{fig:enter-label}
-\end{figure}
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/0f71c511-7259-4474-b1bc-ed9eddbe5ec1" width="200">
+  <p><em>Figure 6: Data visualization buttons.</em></p>
+</div>
 
 
 The second icon is used to apply some digital filters to the data. These filters are only for visualization purposes since those are not applied to the recorded data. This can help you to identify some specific patterns in your data. You need to select a filter (low pass, high pass...) and then you can choose the channel/s you will apply it to, the cut off frequency, the type and order (see the following figure). 
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.5\linewidth]{Images/Screenshot_2025-01-30_11-33-32.png}
-    \caption{Filter selection.}
-    \label{fig:enter-label}
-\end{figure}
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/5c522565-6c6a-4db2-8b6b-df7aff0dd194" width="300">
+  <p><em>Figure 7: Filter selection.</em></p>
+</div>
 
 The third icon can be used to open the FFT visualizer of your data.
 
 The fourth one, can be used to change the scaling of the visualization of the data. You can increase or decrease the space between each row in graph spacing. The time discretization of the visualization can be changed "time" and the scaling of the amplitude of the data can be changed in "major grid scaling". 
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.5\linewidth]{Images/Screenshot_2025-02-03_09-16-19.png}
-    \caption{Scaling settings}
-    \label{fig:enter-label}
-\end{figure}
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/1fb57af4-6ce9-4755-b2cf-59495f5307eb" width="300">
+  <p><em>Figure 8: Scaling settings</em></p>
+</div>
 
 ## HPI post
 
