@@ -5,10 +5,11 @@
 ## Introduction
 This document explains the main steps you need to follow to run the Hedscan software.
 
-Some utility scripts that will be mentioned in this document can be find the path "Home/opm-utility-scripts". 
+Some utility scripts that will be mentioned in this document can be find the path "~/opm-utility-scripts/". 
 
-If one wants to do an OPM recording in parallel with some recording with the MEG scan, it is important that when defining the preparation, the "internal active shielding" is off. To check so, click to "change" in Acquisition and check that the bottom checkbox called "internal active shielding" is off. 
+If one wants to do an OPM recording in parallel with some recording with the MEG scan, it is important that when defining the preparation, the "internal active shielding" is off as internal active shielding interferes with the OPM system. To check so, click to "change" in Acquisition and check that the bottom checkbox called "internal active shielding" is off. 
 
+Before starting make sure the OPM-MEG helmet is mounted and fully secured to the free-standing or chair mounted support and that all sensors are pushed out so that they are flush with the inside of the helmet. If you need to mount the helmet make sure to **always be at least two people**, with one taking care of the cables to avoid tension. **Ask for help from an experienced OPM user** if you have not been trained in how to mount the helmet. 
 
 ## Switching on the system
 
@@ -22,7 +23,7 @@ In the figure the buttons that need to be turned on can be seen. However, it is 
 </div>
 
 
-First, you needs to turn on the power button on the bottom left corner. Then, turn on the individual rack buttons (the ones on the right) one by one from top to bottom with a 3 seconds pause in between approximately. 
+First, you needs to turn on the power button on the bottom left corner. Then, turn on the individual rack buttons (the ones on the right) one by one from top to bottom with ~3 seconds pause in between. 
 
 After that, you need to go back to the Hedscan host computer and open the Hedscan software (which you can find in the desktop). Once the software is open, it will detect that there is a HEDscan system that is on. If not, one may need to wait a few moments. Click on it and click to connect (see following figure). 
 
@@ -38,12 +39,16 @@ After that, you need to go back to the Hedscan host computer and open the Hedsca
 
 To use Hedscan with your participant you will need to correctly position the helmet on the person's head. In this helmet you will find different helmet slots (like holes) where the OPM sensors can be placed. The helmet slots are named as L/Ryyy where yyy is a number describing the location on the helmet. Then, sensors can be placed inside a helmet slot and wired to a specific electronic channel named sXX where XX is a number describing the location of the channel in the rack.
 
-When the software is connected, you will see all the channels that have a sensor connected to it in the different sensor cards. Other important cards we may want to pay attention to are "digital in" and "HPI". 
+When the software is connected, you will see all the channels that have a sensor connected to it in the different sensor cards. Other important cards we may want to pay attention to are "digital in" and "HPI". **Make sure to enable the HPI and digital input channels** by double-clicking on the respective symbols of: hpi217, 218, 219 and 220 and digital in (they turn blue when enabled).
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/583fc70d-0c19-4db7-89b4-63b749d60ae9" width="500">
+  <p><em>Figure 3: Screenshot of the UI when you first opens the software</em></p>
+</div>
 
 The "digital in" receives triggers from the stimulation computer and can be enabled by double clicking on it. The "HPI" card shows the HPI channels and they can be turned on to enable the each channel by double clicking on them too. 
 
 Regarding the buttons, there are 8 buttons in you interface that are very important and useful and can be subdivided into 3 groups:
-
 
 1. The three buttons in the top left, which are the sequence for starting the system up (see number 1 in Figure 3):
    - "Restart sensors": button that restarts the sensors wired to those channels that are selected
@@ -58,13 +63,6 @@ Regarding the buttons, there are 8 buttons in you interface that are very import
    - "Data Vis": button to open the data visualization screen where the data of all the enabled channels is shown
    - "Recorder" button to open the recorder screen to start a recording
    - "settings" button to change the settings of the software.
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/583fc70d-0c19-4db7-89b4-63b749d60ae9" width="500">
-  <p><em>Figure 3: Screenshot of the UI when you first opens the software</em></p>
-</div>
-
-Make sure to enable the HPI coils and the "digital in".
 
 Also, in the bottom left corner (see number 4 in Figure 3) you can find the button to open the command window. 
 
@@ -106,9 +104,13 @@ Probably, all the different recordings that you may want to record in a single s
 
 ## Participant going inside the room
 
-Once all the previous steps are done and the participant is prepared (with non metallic object and clothes, EEG cap if necessary..), the participant can already go inside the shielded room. However, it is important that before, all the sensors are turned off. 
+In addition to the regular "conventional MEG preparation", make sure to always put an EEG cap. This is to provide additional thermal insulation (in participants with little hair) and avoid restricting air flow (in participants with a lot of hair). Once all the previous steps are done and the participant is prepared, the participant can already go inside the shielded room. Make sure to **turn off the sensors before opening the door**. 
 
-Place the participant in the chair and connect all the necessary cables such as the EEG cap cable, the HPI coils cable (which goes into the HEDscan connector, not the conventional one) and the electrodes. Push the participant up into the helmet until they start feeling the curvature of the helmet. After that, the sensors can be pushed in, being careful about not applying too much pressure to the participant. Be more careful with those sensors that can directly touch the skin (mainly in the ears). If that is the case, push the sensor a little out to avoid direct contact with the skin. Give to the participant the alarm bubble, the ear plugs, if necessary, and other things as you would do in a conventional recording. Then, close the door and repeat the same procedure described in section 3. 
+Place the participant in the chair and connect all the necessary cables such as the HPI coils cable (which goes into the HEDscan connector, not the TRIUX), the ECG/EOG electrodes and (if applicable) the EEG cap. Put in ear-tubes if required by for the experiment and - if running EEG - add a hair net to avoid leaving EEG gel on the sensors. Then carefully lift the participant up into the helmet until they start feeling the top of the helmet. After that, the sensors can be pushed in, being careful about not applying too much pressure to the participant. To avoid unintentionally pushing the participants head to one side we advise to center their head at the start by pushing in a few sensors on both sides. 
+
+Be more careful with those sensors that can directly touch the skin (mainly in the ears). If that is the case, push the sensor a little out to avoid direct contact with the skin. 
+
+Once all sensors are in place, give to the participant the alarm bubble, and other stimulus/response equipment needed for the paradigm. Then, close the door and repeat the same procedure described in section 3. 
 
 
 ## HPI pre
@@ -119,7 +121,7 @@ To run the HPI coils, there is a .txt file in the desktop called "How to run HPI
 
 The script will sequentially activate the HPI coils and stop the recording automatically. 
 
-After that, one can also run the check-hpi.py script to make sure that the recording was good and if it shows bad fits, you should check if the hpi coils are properly connected. To do so, once the .fif file was created in the corresponding folder when running the "HPIpre", one can run check-hpi.py in the terminal and select the corresponding .fif file. 
+After that, one can also run the check-hpi.py script to make sure that the recording was good. To do so, once the .fif file was created in the corresponding folder when running the "HPIpre", one can run check-hpi.py in the terminal and select the corresponding .fif file. If you see bad fits, check if the hpi coils are properly connected or if they may have moved.
 
 ## Recording
 
@@ -150,7 +152,7 @@ The second icon is used to apply some digital filters to the data. These filters
   <p><em>Figure 7: Filter selection.</em></p>
 </div>
 
-The third icon can be used to open the FFT visualizer of your data.
+The third icon can be used to open the online-FFT visualizer of your data. Choose averaging of 10 spectra and a frequency resolution of ~1Hz and press the play button. If you want to change the number of averages or frequency resolution, stop the FFT (pause button), change the parameters and press play again.
 
 The fourth one, can be used to change the scaling of the visualization of the data. You can increase or decrease the space between each row in graph spacing. The time discretization of the visualization can be changed "time" and the scaling of the amplitude of the data can be changed in "major grid scaling". 
 
@@ -159,9 +161,15 @@ The fourth one, can be used to change the scaling of the visualization of the da
   <p><em>Figure 8: Scaling settings</em></p>
 </div>
 
-## HPI post
+## HPI post (optional)
 
 After all the recordings related to a participant, you can optionally run the post HPI. To do so, the same steps explained in the HPI pre section, need to be followed for the HPI post. 
 
 Moreover, the add-hpi script (or add-hpi-multi if there are multiple recordings) can be run in order to add the device-to-head transformation that is needed for MNE python to the fif-file.
 </div>
+
+## After the recording
+
+After finishing the recording, turn off the sensors and enter the MSR to let the participant out. Pull out the sensors _until the participant can pull their head out of the helmet_ and only then carefully lower them. Disconnect all the cables and let the participant out of the MSR for debriefing and changing back to their clothes. In the MSR, depending on whether someone will record OPM-MEG right after you, push all the sensors out to be flush with the inside of the helmet (if someone is recording OPM-MEG after you) or push them fully in for putting the system in the storage closet (if someone is recording SQUID-MEG after you). *Only move the helmet together with a second person* that takes care of the cables and *ask for help from an experienced OPM-MEG user* if you have not been trained in it.
+
+Unless someone is recording right after you, make sure to turn off the OPM rack in reverse order from "Switching on the system".
