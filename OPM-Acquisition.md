@@ -9,6 +9,11 @@ Some utility scripts that will be mentioned in this document can be find the pat
 
 If one wants to do an OPM recording in parallel with some recording with the MEG scan, it is important that when defining the preparation, the "internal active shielding" is off as internal active shielding interferes with the OPM system. To check so, click to "change" in Acquisition and check that the bottom checkbox called "internal active shielding" is off. 
 
+<div align="center">
+  <img src="https://github.com/natmegsweden/NatMEG_Wiki/raw/main/wiki_images/OPM_support_and_sensorsout.png" width="800">
+  <p><em>Figure 1: *left:* Free-standing helmet mount. *right:* sensors pulled out to be flush with inner helmet surface. </em></p>
+</div>
+
 Before starting make sure the OPM-MEG helmet is mounted and fully secured to the free-standing or chair mounted support and that all sensors are pushed out so that they are flush with the inside of the helmet. If you need to mount the helmet make sure to **always be at least two people**, with one taking care of the cables to avoid tension. **Ask for help from an experienced OPM user** if you have not been trained in how to mount the helmet. 
 
 ## Switching on the system
@@ -18,8 +23,8 @@ To turn on the system, you need to go behind the MEG room and find the Hedscan s
 In the figure the buttons that need to be turned on can be seen. However, it is important to follow the correct order.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/46e9b2da-d079-44c7-8106-e502b24a9e83" width="200">
-  <p><em>Figure 1: Hedscan system</em></p>
+  <img src="https://github.com/user-attachments/assets/46e9b2da-d079-44c7-8106-e502b24a9e83" width="400">
+  <p><em>Figure 2: Hedscan system</em></p>
 </div>
 
 
@@ -30,7 +35,7 @@ After that, you need to go back to the Hedscan host computer and open the Hedsca
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/d700134b-bb87-4bfc-829a-e41015a93971" width="500">
-  <p><em>Figure 2: Screenshot of Hedscan UI when connecting with a Hedscan system</em></p>
+  <p><em>Figure 3: Screenshot of Hedscan UI when connecting with a Hedscan system</em></p>
 </div>
 
 ## Starting up the sensors
@@ -42,8 +47,8 @@ To use Hedscan with your participant you will need to correctly position the hel
 When the software is connected, you will see all the channels that have a sensor connected to it in the different sensor cards. Other important cards we may want to pay attention to are "digital in" and "HPI". **Make sure to enable the HPI and digital input channels** by double-clicking on the respective symbols of: hpi217, 218, 219 and 220 and digital in (they turn blue when enabled).
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/583fc70d-0c19-4db7-89b4-63b749d60ae9" width="500">
-  <p><em>Figure 3: Screenshot of the UI when you first opens the software</em></p>
+  <img src="https://github.com/user-attachments/assets/583fc70d-0c19-4db7-89b4-63b749d60ae9" width="800">
+  <p><em>Figure 4: Screenshot of the UI when you first opens the software</em></p>
 </div>
 
 The "digital in" receives triggers from the stimulation computer and can be enabled by double clicking on it. The "HPI" card shows the HPI channels and they can be turned on to enable the each channel by double clicking on them too. 
@@ -77,8 +82,8 @@ It is important to mention that this process needs to be done with the MSR door 
 Again, the channels will start blinking until they stop and turn blue. If some channel still remains green, you can select it and initialize it again.  If the problem persists, you may turn off the channel in question so it will not interfere with its neighbors.
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/85b411f8-18c5-4e21-8594-6fd5bb24e122" width="500">
-  <p><em>Figure 4: Screenshot of the UI when the sensors are green and some of them red.</em></p>
+  <img src="https://github.com/user-attachments/assets/85b411f8-18c5-4e21-8594-6fd5bb24e122" width="800">
+  <p><em>Figure 5: Screenshot of the UI when the sensors are green and some of them red.</em></p>
 </div>
 
 
@@ -98,7 +103,7 @@ Probably, all the different recordings that you may want to record in a single s
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/37d8b41e-a9f8-4214-9141-e88029db6aa7" width="500">
-  <p><em>Figure 5: Screenshot of the recording window</em></p>
+  <p><em>Figure 6: Screenshot of the recording window</em></p>
 </div>
 
 
@@ -141,7 +146,7 @@ On the top left part of the visualizer window you can find different icons. Some
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/0f71c511-7259-4474-b1bc-ed9eddbe5ec1" width="200">
-  <p><em>Figure 6: Data visualization buttons.</em></p>
+  <p><em>Figure 7: Data visualization buttons.</em></p>
 </div>
 
 
@@ -149,7 +154,7 @@ The second icon is used to apply some digital filters to the data. These filters
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/5c522565-6c6a-4db2-8b6b-df7aff0dd194" width="300">
-  <p><em>Figure 7: Filter selection.</em></p>
+  <p><em>Figure 8: Filter selection.</em></p>
 </div>
 
 The third icon can be used to open the online-FFT visualizer of your data. Choose averaging of 10 spectra and a frequency resolution of ~1Hz and press the play button. If you want to change the number of averages or frequency resolution, stop the FFT (pause button), change the parameters and press play again.
@@ -158,7 +163,7 @@ The fourth one, can be used to change the scaling of the visualization of the da
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/1fb57af4-6ce9-4755-b2cf-59495f5307eb" width="300">
-  <p><em>Figure 8: Scaling settings</em></p>
+  <p><em>Figure 9: Scaling settings</em></p>
 </div>
 
 ## HPI post (optional)
