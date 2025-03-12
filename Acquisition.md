@@ -9,7 +9,7 @@ Open: Menu -> Neuromag -> Acquisition
 
 1. Load project
 2. Load settings
-> If you use STI channels it is recommended that you add all STI channels, even if you only use some of them. This is because of how the composite channels (STI101, STI102) is configured.
+> If you use STI channels it is recommended that you add all STI channels, even if you only use some of them. This is because of how the composite channels (STI101, STI102) are configured.
 3. Add participant (as Patient)
 
 > Do [Digitisation](Digitization-hpi) (save preparation)
