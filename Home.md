@@ -18,7 +18,8 @@ Welcome to the NatMEG wiki, here you can find documentation for issues related t
 * [Tuning](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Tuning)
 
 [(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Lab-Manual.pdf)
-[(pdf download)](https://github.com/natmegsweden/NatMEG_Wiki/main/checklkist_MEG.docx)
+
+[Download the MEG Checklist](https://raw.githubusercontent.com/natmegsweden/NatMEG_Wiki/main/checklist_MEG.docx)
 
 ## Working on the server
 * [Connect to Compute](https://github.com/natmegsweden/NatMEG_Wiki/wiki/Connect-to-Compute)
