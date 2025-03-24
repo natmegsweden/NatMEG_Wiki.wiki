@@ -7,6 +7,7 @@ Some tips and tricks are available in [Presentation-script-tips](Presentation-sc
 Example scripts: 
 * [Resting state paradigm](Presentation‐code‐example‐Resting‐state‐paradigm)
 * [Auditory oddball paradigm](Presentation-code-example-Auditory-oddball-paradigm)
+* [GoNoGo task](GoNoGo_freqTagging)
 
 ## Setting up the response buttons
 
