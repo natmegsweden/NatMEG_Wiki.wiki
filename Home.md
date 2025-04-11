@@ -1,3 +1,7 @@
+# New wiki at [k-cir.github.io/cir-wiki](https://k-cir.github.io/cir-wiki)
+
+**This wiki is no longer maintained.**
+
 Welcome to the NatMEG wiki, here you can find documentation for issues related to the NatMEG lab, including lab guides, the data analysis infrastructure (the Compute server), and tips for data analysis.
 
 ## Working in the lab
